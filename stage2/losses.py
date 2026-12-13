@@ -3,25 +3,18 @@ import torch
 import torch.nn.functional as F
 
 
-def group_size(method, step, total, area):
-    # step is zero-based, measured in optimizer updates.
-    if method == "lift":
-        return area
-    if method == "place":
-        return 16
-    if method == "adaptive":
-        return (64, 32, 16)[min(2, 3 * step // total)]
-    raise ValueError(method)
-
-
 def output_loss(student, teacher, method, step, total):
+    if method not in ("lift", "place"):
+        raise ValueError(method)
+    return regression_loss(student, teacher, None if method == "lift" else 16)
+
+
+def regression_loss(student, teacher, group):
     x, y = student.float().flatten(2), teacher.detach().float().flatten(2)
-    if method == "kd":
-        return F.mse_loss(x, y), 0
-    k = group_size(method, step, total, x.size(-1))
+    k = x.size(-1) if group is None else group
     if x.size(-1) % k:
         raise ValueError(f"Spatial size must be divisible by {k}")
-    if method != "lift":
+    if group is not None:
         order = (x.detach() - y).square().argsort(dim=-1)
         x, y = x.gather(-1, order), y.gather(-1, order)
     x, y = x.unflatten(-1, (-1, k)), y.unflatten(-1, (-1, k))
