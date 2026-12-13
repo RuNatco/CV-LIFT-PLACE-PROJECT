@@ -5,24 +5,13 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from PIL import Image, ImageDraw, ImageFont
 from matplotlib.font_manager import findfont
+from shared.results import load_rows, write_csv
 from common import C, RUN, METHODS, MODELS, read, save
 
 dest = RUN / "report"
 dest.mkdir(exist_ok=True)
-rows = []
-for m in MODELS:
-    quality = read(RUN / "metrics" / f"{m}.json")
-    speed = read(RUN / "benchmark" / f"{m}.json")
-    assert quality["n"] == C["eval_n"]
-    row = dict(model=m, fid=quality["fid"], clipscore=quality["clipscore"],
-               seconds=speed["seconds"], peak_gib=speed["peak_gib"],
-               params_M=speed["unet_params"]/1e6)
-    row["speedup"] = (rows[0]["seconds"] if rows else row["seconds"]) / row["seconds"]
-    rows.append(row)
-with (dest / "results.csv").open("w", newline="") as f:
-    w = csv.DictWriter(f, fieldnames=list(rows[0]))
-    w.writeheader()
-    w.writerows(rows)
+rows = load_rows(RUN, MODELS)
+write_csv(dest / "results.csv", rows)
 
 fig, axes = plt.subplots(1, 2, figsize=(11,4))
 for m in METHODS:

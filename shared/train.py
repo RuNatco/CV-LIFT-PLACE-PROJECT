@@ -12,6 +12,7 @@ from diffusers import AutoencoderKL, DDPMScheduler, UNet2DConditionModel
 from transformers import CLIPTokenizer, CLIPTextModel
 from common import C, RUN, METHODS, read, save, setup
 from stage1.kd import output_loss
+from shared.worker import train_rows
 
 
 class Pairs(Dataset):
@@ -77,7 +78,7 @@ def train(method, pilot):
     total = C["warmup"] + C["pilot"] if pilot else read(RUN / "budget.json")["steps"]
     teacher_id = C["teacher"]
     tokenizer = CLIPTokenizer.from_pretrained(teacher_id, subfolder="tokenizer")
-    data = Pairs(read(RUN / "train.json"), tokenizer)
+    data = Pairs(train_rows(RUN), tokenizer)
     noise_schedule = DDPMScheduler.from_pretrained(teacher_id, subfolder="scheduler")
     def frozen(cls, name):
         return cls.from_pretrained(teacher_id, subfolder=name, torch_dtype=torch.bfloat16

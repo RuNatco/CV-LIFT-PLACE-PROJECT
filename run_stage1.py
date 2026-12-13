@@ -1,3 +1,8 @@
+"""Prepare the data, generate SD 2.1, train KD and compare both models."""
+from shared.launcher import launch
+from shared.worker import export_inputs
+
+
 def run(ctx):
     if ctx.download:
         ctx.job(0, "download", "stage1/download.py")
@@ -10,6 +15,14 @@ def run(ctx):
             ctx.train(1, "kd", pilot=True)
             ctx.job(1, "budget", "stage1/budget.py")
         print((ctx.root / "budget.json").read_text(), flush=True)
+        if ctx.export_worker:
+            export_inputs(ctx.root)
         ctx.train(1, "kd")
+        ctx.generate(1, "kd")
 
     ctx.pair(lambda: ctx.generate(0, "baseline"), ordinary_kd)
+    ctx.evaluate(1)
+
+
+if __name__ == "__main__":
+    launch(1, run)

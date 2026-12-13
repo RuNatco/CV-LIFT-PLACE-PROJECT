@@ -3,8 +3,10 @@
 Запуск из корня после настройки окружения и RUNS_DIR из главного README.
 
 ```bash
-python run.py --stage 1 --download
+python run_stage1.py --download
 ```
+
+Для [отдельной третьей GPU](../TWO_SERVERS.md) без общего диска добавьте --export-worker. После пилота появится переносимая папка worker/.
 
 Флаг --download нужен для публичных архивов BK-SDM preprocessed_11k и COCO val2014. Для готовых данных уберите флаг. В config.json задайте train_csv (CSV UTF-8 со столбцами file_name,text, пути относительно CSV или абсолютные), coco_images и coco_annotations (captions_val2014.json). При разных клонах обеспечьте доступ к файлам изображений всем участникам. Скачивание по умолчанию пишет в data/ первого клона. Не удаляйте data/downloads/laion11k.
 
@@ -14,3 +16,5 @@ python run.py --stage 1 --download
 - При нехватке памяти уменьшите micro_batch с 8 до 4 или 2 и используйте новое имя --run. Batch должен делиться на micro_batch.
 
 Перед передачей проверьте stage1.done.json, config.json, train.json, coco.json, budget.json, images/baseline/ и training/kd/. Передайте доступ ко всему каталогу эксперимента и исходным данным.
+
+Результаты этой стадии — `runs/block1/stage1/results.csv` при стандартных настройках. В таблице FID, CLIPScore, секунды на кадр, пиковая память, число параметров U-Net и ускорение относительно SD 2.1.

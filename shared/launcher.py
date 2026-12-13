@@ -1,8 +1,8 @@
 """One command per contributor. No ML imports in the launcher."""
 import argparse
+from contextlib import ExitStack
 from concurrent.futures import ThreadPoolExecutor
 import fcntl
-import importlib
 import json
 import os
 from pathlib import Path
@@ -11,7 +11,10 @@ import subprocess
 import sys
 import time
 
-ROOT = Path(__file__).resolve().parent
+from shared.results import load_rows, write_csv
+
+ROOT = Path(__file__).resolve().parents[1]
+GROUPS = {1: ("baseline", "kd"), 2: ("lift", "place"), 3: ("adaptive",)}
 PLAN = {
     1: "LAION/COCO → SD 2.1 baseline (GPU A) + pilot and ordinary KD (GPU B)",
     2: "LIFT (GPU A) + LIFT/PLACE (GPU B)",
@@ -55,13 +58,36 @@ class Run:
     def generate(self, gpu, name):
         self.job(gpu, "generate_" + name, "shared/generate.py", name)
 
+    def evaluate(self, number):
+        names = GROUPS[number]
+
+        def benchmark():
+            for name in names:
+                if not (self.root / "benchmark" / f"{name}.json").is_file():
+                    self.job(0, "bench_" + name, "shared/generate.py", name, "--bench")
+
+        def metrics():
+            missing = [m for m in names if not (self.root / "metrics" / f"{m}.json").is_file()]
+            if missing:
+                self.job(1, f"quality_stage{number}", "shared/metrics.py", *missing)
+
+        self.pair(benchmark, metrics)
+        rows = load_rows(self.root, names)
+        path = self.root / f"stage{number}" / "results.csv"
+        write_csv(path, rows)
+        print(path.read_text(), flush=True)
+
     def verify(self, number):
-        files = ["train.json", "coco.json", "budget.json", "images/baseline/done.json"]
-        names = ["kd"]
-        if number >= 2:
-            names.extend(["lift", "place"])
+        files = ["train.json", "coco.json", "budget.json"]
+        names = []
+        for i in range(1, number + 1):
+            files.append(f"stage{i}/results.csv")
+            for model in GROUPS[i]:
+                files.extend([f"images/{model}/done.json", f"metrics/{model}.json",
+                              f"benchmark/{model}.json"])
+                if model != "baseline":
+                    names.append(model)
         if number == 3:
-            names.append("adaptive")
             files.extend(["report/report.md", "report/results.csv", "report/slides.html"])
         for name in names:
             files.extend("training/" + name + "/" + f for f in
@@ -77,42 +103,62 @@ class Run:
         return {"stage": number, "trained": names, "steps": steps, "files": files}
 
 
-def main():
+def launch(stage, execute):
     parser = argparse.ArgumentParser()
-    parser.add_argument("--stage", choices=["1", "2", "3", "all"], required=True)
     parser.add_argument("--config", type=Path)
     parser.add_argument("--run", default="block1")
     parser.add_argument("--runs-dir", type=Path, default=Path(os.getenv("RUNS_DIR", ROOT / "runs")))
-    parser.add_argument("--gpus", default=os.environ.get("CUDA_VISIBLE_DEVICES", "0,1"))
+    parser.add_argument("--gpus")
     parser.add_argument("--plan", action="store_true")
     parser.add_argument("--smoke", action="store_true")
-    parser.add_argument("--download", action="store_true")
+    if stage == 1:
+        parser.add_argument("--download", action="store_true")
+        parser.add_argument("--export-worker", action="store_true")
+    parser.set_defaults(mode="local")
+    if stage == 3:
+        mode = parser.add_mutually_exclusive_group()
+        mode.add_argument("--train-only", action="store_const", const="worker", dest="mode")
+        mode.add_argument("--finish", action="store_const", const="finish", dest="mode")
     args = parser.parse_args()
     if not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_-]*", args.run):
         parser.error("Use a simple run name")
-    cards = [s.strip() for s in args.gpus.split(",")]
-    stages = list(PLAN) if args.stage == "all" else [int(args.stage)]
+    worker = args.mode == "worker"
+    visible = os.environ.get("CUDA_VISIBLE_DEVICES", "0" if worker else "0,1")
+    cards = [s.strip() for s in (args.gpus or visible).split(",")]
+    if worker and not args.gpus:
+        cards = cards[:1]
     root = args.runs_dir.resolve() / (args.run + ("_smoke" if args.smoke else ""))
-    if args.download and stages[0] != 1:
-        parser.error("--download доступен только на стадии 1")
     if args.plan:
-        print(root, cards)
-        for stage in stages:
-            print(stage, PLAN[stage])
+        if worker:
+            print(root, cards, "Adaptive PLACE → training/adaptive/worker.json")
+            return
+        print(root, cards, PLAN[stage])
+        print("Оценка:", ", ".join(GROUPS[stage]), "→", root / f"stage{stage}/results.csv")
         return
-    if len(cards) != 2 or not all(cards) or cards[0] == cards[1]:
-        parser.error("Нужны два разных GPU, например --gpus 0,1")
-    if stages[0] != 1 and not (root / "stage1.done.json").is_file():
+    if worker and (len(cards) != 1 or not cards[0]):
+        parser.error("Для --train-only нужна одна карта, например --gpus 0")
+    if not worker and (len(cards) != 2 or not all(cards) or cards[0] == cards[1]):
+        parser.error("На основном сервере нужны две карты, например --gpus 0,1")
+    if worker:
+        for item in ("config.json", "train.json", "budget.json"):
+            if not (root / item).is_file():
+                parser.error(f"Нет {root / item}. Передайте содержимое worker/ с первого сервера.")
+    elif stage != 1 and not (root / "stage1.done.json").is_file():
         parser.error(f"Нет результатов стадии 1 в {root}. Проверьте --runs-dir, --run и --smoke.")
     root.mkdir(parents=True, exist_ok=True)
-    with (root / ".lock").open("a") as lock:
-        try:
-            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-        except BlockingIOError:
-            parser.error("Этот эксперимент уже занят другим участником")
+    with ExitStack() as stack:
+        locks = [] if worker else [".lock"]
+        if stage == 3:
+            locks.append(".adaptive.lock")
+        for lockname in locks:
+            lock = stack.enter_context((root / lockname).open("a"))
+            try:
+                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            except BlockingIOError:
+                parser.error("Эта часть эксперимента уже запущена")
         (root / "logs").mkdir(exist_ok=True)
         conf = root / "config.json"
-        if stages[0] == 1 or args.config:
+        if stage == 1 or args.config:
             cfg = json.loads((args.config or ROOT / "config.json").read_text())
             if args.smoke:
                 cfg.update(train_n=8, eval_n=4, warmup=1, pilot=1, micro_batch=1,
@@ -124,20 +170,20 @@ def main():
                 parser.error("Параметры изменились. Задайте другое имя --run")
             if not conf.exists():
                 conf.write_text(json.dumps(cfg, indent=2))
-        ctx = Run(root, cards, args.download)
-        for stage in stages:
-            if stage > 1:
-                if not (root / f"stage{stage-1}.done.json").is_file():
-                    parser.error(f"Сначала завершите стадию {stage-1}")
-                ctx.verify(stage-1)
-            print(PLAN[stage], flush=True)
-            importlib.import_module(f"stage{stage}.pipeline").run(ctx)
-            receipt = root / f"stage{stage}.done.json"
-            tmp = receipt.with_suffix(".tmp")
-            tmp.write_text(json.dumps(ctx.verify(stage), indent=2))
-            tmp.replace(receipt)
-            print("Готово", receipt, flush=True)
-
-
-if __name__ == "__main__":
-    main()
+        ctx = Run(root, cards, getattr(args, "download", False))
+        ctx.mode = args.mode
+        ctx.export_worker = getattr(args, "export_worker", False)
+        if worker:
+            execute(ctx)
+            return
+        if stage > 1:
+            if not (root / f"stage{stage-1}.done.json").is_file():
+                parser.error(f"Сначала завершите стадию {stage-1}")
+            ctx.verify(stage-1)
+        print(PLAN[stage], flush=True)
+        execute(ctx)
+        receipt = root / f"stage{stage}.done.json"
+        tmp = receipt.with_suffix(".tmp")
+        tmp.write_text(json.dumps(ctx.verify(stage), indent=2))
+        tmp.replace(receipt)
+        print("Готово", receipt, flush=True)
