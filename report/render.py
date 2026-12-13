@@ -13,7 +13,7 @@ dest.mkdir(exist_ok=True)
 comparison = read(RUN / "comparison.json")
 rows = comparison["rows"]
 timing_note = ("Все модели измерены заново на одной GPU." if comparison["rebench"] else
-               "Ускорение относительно локального SD 2.1 каждой стадии. В таблице показан baseline стадии 1.")
+               "Ускорение относительно локального SD 2.1 каждой стадии. SD 2.1 и исходный Tiny в таблице взяты из стадии 1.")
 write_csv(dest / "results.csv", rows)
 
 fig, axes = plt.subplots(1, 2, figsize=(11,4))
@@ -42,13 +42,21 @@ grid.save(dest / "grid.png")
 save(dest / "prompts.json", records)
 budget = read(RUN / "budget.json")
 lines = ["# Ускорение генерации изображений", "", timing_note, "",
-         f"SD 2.1 Base и дообучение BK-SDM-Tiny v2. Шагов на метод — {budget['steps']}.",
+         f"SD 2.1 Base, исходный BK-SDM-Tiny v2 и четыре варианта его дообучения. Шагов на метод — {budget['steps']}.",
+         "baseline — SD 2.1 Base; tiny_pretrained — опубликованный BK-SDM-Tiny v2 без дополнительных шагов.",
          f"LAION — {C['train_n']} пар. COCO — {C['eval_n']} подписей. Seed — {C['seed']}.",
          f"DDIM, {C['inference_steps']} шагов, CFG {C['guidance']}, 512×512. CLIP — {C['clip']}.",
          "", "| Метод | FID ↓ | CLIPScore ↑ | с/кадр ↓ | Пик GiB ↓ | Ускорение |",
          "|---|---:|---:|---:|---:|---:|"]
 for r in rows:
     lines.append("| {model} | {fid:.2f} | {clipscore:.3f} | {seconds:.3f} | {peak_gib:.2f} | {speedup:.2f}× |".format(**r))
+lines += ["", "## Изменение метрик после дообучения относительно исходного Tiny"]
+by_name = {r["model"]: r for r in rows}
+initial = by_name["tiny_pretrained"]
+for method in METHODS:
+    result = by_name[method]
+    lines.append(f"- tiny_pretrained → {method}, ΔFID {result['fid']-initial['fid']:+.2f}, "
+                 f"ΔCLIPScore {result['clipscore']-initial['clipscore']:+.3f}.")
 lines += ["", "## Изменение метрик относительно предыдущего метода"]
 for a,b in zip(rows[1:], rows[2:]):
     lines.append(f"- {a['model']} → {b['model']}, ΔFID {b['fid']-a['fid']:+.2f}, "
@@ -78,13 +86,14 @@ td:first-child,th:first-child{{text-align:left}}th{{color:#00665d}}
 @page{{size:landscape;margin:0}}
 </style>
 <section><h1>Ускорение генерации изображений</h1>
-<p>SD 2.1 Base → BK-SDM-Tiny v2</p>
+<p>SD 2.1 Base, исходный BK-SDM-Tiny v2 и его дообучение</p>
 <p>Как сжатие влияет на скорость и память? Поможет ли переменный размер группы сохранить качество?</p></section>
 <section><h1>Четыре варианта дообучения</h1>
 <ol><li>KD — квадратичная ошибка выходов.</li><li>LIFT — оценка масштаба и сдвига, затем коррекция остатка.</li>
 <li>PLACE — LIFT по группам из 16 элементов, отсортированных по ошибке.</li>
 <li>Adaptive PLACE — меняем K по третям обучения, 64 → 32 → 16.</li></ol>
-<p>Общий старт Tiny v2, {C['train_n']} пар LAION, {budget['steps']} шагов, batch {C['batch']}.</p></section>
+<p>Общий старт Tiny v2, {C['train_n']} пар LAION, {budget['steps']} шагов, batch {C['batch']}.
+Строка tiny_pretrained — качество исходного чекпойнта до этих шагов.</p></section>
 <section><h1>Динамика обучения</h1><img src="training.png"></section>
 <section><h1>COCO · {C['eval_n']} подписей</h1><table>
 <tr><th>Метод</th><th>FID ↓</th><th>CLIP ↑</th><th>с/кадр</th><th>GiB</th><th>Ускорение</th></tr>

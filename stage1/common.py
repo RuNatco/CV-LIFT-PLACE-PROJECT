@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parent
 RUN = Path(os.environ.get("PROJECT_RUN", ROOT / "runs/default"))
 C = json.loads((RUN / "config.json").read_text())
 METHODS = ["kd"]
-MODELS = ["baseline", *METHODS]
+MODELS = ["baseline", "tiny_pretrained", *METHODS]
 
 
 def save(path, obj):

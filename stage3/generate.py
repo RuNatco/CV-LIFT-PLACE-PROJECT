@@ -8,12 +8,17 @@ from common import C, MODELS, RUN, read, save, setup
 
 def main(name, bench):
     setup()
+    pins = read(RUN / "revisions.json")
     kwargs = {}
-    if name != "baseline":
+    if name == "tiny_pretrained":
+        # Same initial U-Net as training; keep the teacher's VAE/text encoder and sampler.
+        kwargs["unet"] = UNet2DConditionModel.from_pretrained(
+            C["student"], revision=pins["student"], subfolder="unet", torch_dtype=torch.float16)
+    elif name != "baseline":
         kwargs["unet"] = UNet2DConditionModel.from_pretrained(
             RUN / "training" / name / "unet", torch_dtype=torch.float16)
     pipe = StableDiffusionPipeline.from_pretrained(C["teacher"], torch_dtype=torch.float16,
-                                                 revision=read(RUN / "revisions.json")["teacher"],
+                                                 revision=pins["teacher"],
                                                  **kwargs).to("cuda")
     pipe.scheduler = DDIMScheduler.from_config(pipe.scheduler.config)
     pipe.set_progress_bar_config(disable=True)

@@ -16,7 +16,7 @@ from results import load_rows, write_csv
 
 ROOT = Path(__file__).resolve().parent
 STAGE = 2
-MODELS = ('baseline', 'lift', 'place')
+MODELS = ('baseline', 'tiny_pretrained', 'lift', 'place')
 
 
 class Run:
@@ -101,7 +101,7 @@ class Run:
             copy(f"benchmark/{name}.json")
             for row in examples:
                 copy(f"images/{name}/{row['id']:05}.png")
-            if name != "baseline":
+            if name not in ("baseline", "tiny_pretrained"):
                 done = json.loads((self.root / "training" / name / "done.json").read_text())
                 if done["steps"] != cfg["steps"]:
                     raise ValueError(f"{name}: неверное число шагов")

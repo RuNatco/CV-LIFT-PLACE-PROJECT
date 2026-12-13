@@ -63,7 +63,7 @@ def coco():
     root = data / "coco"
     for name, prefix in [("annotations/annotations_trainval2014.zip", "annotations/captions_val2014.json"),
                          ("zips/val2014.zip", "val2014/")]:
-        archive = fetch("https://images.cocodataset.org/" + name)
+        archive = fetch("https://s3.amazonaws.com/images.cocodataset.org/" + name)
         with zipfile.ZipFile(archive) as src:
             for item in src.infolist():
                 if item.filename.startswith(prefix) and not item.is_dir():

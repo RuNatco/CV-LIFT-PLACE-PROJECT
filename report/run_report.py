@@ -10,8 +10,9 @@ import sys
 from results import load_rows, write_csv
 
 ROOT = Path(__file__).resolve().parent
-GROUPS = {1: ("baseline", "kd"), 2: ("baseline", "lift", "place"),
-          3: ("baseline", "adaptive")}
+REFERENCES = ("baseline", "tiny_pretrained")
+GROUPS = {1: (*REFERENCES, "kd"), 2: (*REFERENCES, "lift", "place"),
+          3: (*REFERENCES, "adaptive")}
 ALL = tuple(dict.fromkeys(name for group in GROUPS.values() for name in group))
 
 
@@ -38,6 +39,10 @@ def main():
         parser.error("Передайте результаты в порядке 1, 2, 3")
     if len({s["experiment"] for s in signatures}) != 1:
         parser.error("Разные входные данные, параметры или версии моделей. Сверьте config.json и revisions.json.")
+    for source in summaries:
+        if not all((source / folder / "tiny_pretrained.json").is_file()
+                   for folder in ("metrics", "benchmark")):
+            parser.error(f"{source}: нет оценки исходного Tiny. Повторите запуск стадии обновлённым кодом.")
     dest = args.out.resolve()
     if any(dest == p or p in dest.parents for p in roots):
         parser.error("Укажите отдельную папку --out вне папок стадий")
@@ -50,16 +55,16 @@ def main():
     rows, references = [], []
     for i, source in enumerate(summaries, 1):
         stage_rows = load_rows(source, GROUPS[i])
-        references.append(dict(stage=i, **stage_rows[0]))
+        references.extend(dict(stage=i, **row) for row in stage_rows if row["model"] in REFERENCES)
         for row in stage_rows:
             name = row["model"]
-            if name == "baseline" and i != 1:
+            if name in REFERENCES and i != 1:
                 continue
             rows.append(row)
             shutil.copytree(source / "images" / name, dest / "images" / name)
             (dest / "metrics").mkdir(exist_ok=True)
             shutil.copyfile(source / "metrics" / f"{name}.json", dest / "metrics" / f"{name}.json")
-            if name != "baseline":
+            if name not in REFERENCES:
                 folder = dest / "training" / name
                 folder.mkdir(parents=True)
                 shutil.copyfile(source / "training" / name / "loss.csv", folder / "loss.csv")

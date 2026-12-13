@@ -4,14 +4,16 @@
 
 | Папка | Где запускать | Команда внутри папки | Модели |
 |---|---|---|---|
-| [stage1](stage1/README.md) | Сервер A, GPU 0 | `python run_stage1.py --gpu 0` | SD 2.1, обычная KD |
-| [stage2](stage2/README.md) | Сервер A, GPU 1 | `python run_stage2.py --gpu 1` | SD 2.1, LIFT, LIFT + PLACE |
-| [stage3](stage3/README.md) | Сервер B, GPU 0 | `python run_stage3.py --gpu 0` | SD 2.1, Adaptive PLACE |
-| [report](report/README.md) | После экспериментов, CPU | `python run_report.py summary_stage1 summary_stage2 summary_stage3` | Сводка пяти моделей |
+| [stage1](stage1/README.md) | Сервер A, GPU 0 | `python run_stage1.py --gpu 0` | SD 2.1, исходный Tiny, обычная KD |
+| [stage2](stage2/README.md) | Сервер A, GPU 1 | `python run_stage2.py --gpu 1` | SD 2.1, исходный Tiny, LIFT, LIFT + PLACE |
+| [stage3](stage3/README.md) | Сервер B, GPU 0 | `python run_stage3.py --gpu 0` | SD 2.1, исходный Tiny, Adaptive PLACE |
+| [report](report/README.md) | После экспериментов, CPU | `python run_report.py summary_stage1 summary_stage2 summary_stage3` | Сводка шести моделей |
 
 ## Как устроено сравнение
 
 Каждый эксперимент самостоятельно получает SD 2.1 Base и измеряет её на своей карте. Учитель заморожен. Во всех четырёх вариантах дообучения студент начинает с одинаковых опубликованных весов BK-SDM-Tiny v2. Сравнение ограничено дообучением одного размера студента.
+
+В каждой стадии отдельно оценивается исходный студент без дополнительных шагов — строка tiny_pretrained. Она использует исходный U-Net студента в том же pipeline SD 2.1 и на тех же подписях и seed, что и дообученные варианты. Это контрольная точка для оценки пользы дообучения. Все ускорения по-прежнему считаются относительно SD 2.1.
 
 Код подготовки данных и метрик скопирован в каждую папку. Для сопоставимых результатов сохраняйте одинаковые настройки и алгоритмы оценки. Значения по умолчанию — 10 000 пар LAION, 500 подписей COCO, 3 000 шагов на метод, batch 32 и seed 42. Каждая папка содержит локальную копию конфигурации. Общего файла настроек нет.
 
