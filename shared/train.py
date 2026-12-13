@@ -11,7 +11,7 @@ from PIL import Image, ImageOps
 from diffusers import AutoencoderKL, DDPMScheduler, UNet2DConditionModel
 from transformers import CLIPTokenizer, CLIPTextModel
 from common import C, RUN, METHODS, read, save, setup
-from losses import output_loss
+from stage1.kd import output_loss
 
 
 class Pairs(Dataset):
@@ -65,6 +65,12 @@ def features(net):
 
 
 def train(method, pilot):
+    if method == "kd":
+        loss_fn = output_loss
+    elif method == "adaptive":
+        from stage3.adaptive import output_loss as loss_fn
+    else:
+        from stage2.losses import output_loss as loss_fn
     setup()
     folder = RUN / ("pilot" if pilot else "training") / method
     folder.mkdir(exist_ok=True, parents=True)
@@ -134,7 +140,7 @@ def train(method, pilot):
                 with torch.autocast("cuda", dtype=torch.bfloat16):
                     pred = student(noisy, ts, cond).sample.float()
                 diffusion = F.mse_loss(pred, target)
-                out, k = output_loss(pred, ref, method, step, total)
+                out, k = loss_fn(pred, ref, method, step, total)
                 assert len(sf) == len(tf) == 4
                 for i in sf:
                     assert sf[i].shape == tf[i].shape, (i, sf[i].shape, tf[i].shape)
