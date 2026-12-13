@@ -1,16 +1,11 @@
-"""Train and generate in parallel, then evaluate LIFT and LIFT + PLACE."""
+"""Independent experiment: SD 2.1 baseline, LIFT and LIFT + PLACE."""
 from shared.launcher import launch
 
 
 def run(ctx):
-    ctx.job(0, "check_lift_place", "stage2/check.py")
-
-    def student(gpu, name):
-        ctx.train(gpu, name)
-        ctx.generate(gpu, name)
-
-    ctx.pair(lambda: student(0, "lift"), lambda: student(1, "place"))
-    ctx.evaluate(2)
+    ctx.job("check_lift_place", "stage2/check.py")
+    ctx.train("lift")
+    ctx.train("place")
 
 
 if __name__ == "__main__":

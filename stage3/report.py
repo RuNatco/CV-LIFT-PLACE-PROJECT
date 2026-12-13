@@ -5,12 +5,15 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from PIL import Image, ImageDraw, ImageFont
 from matplotlib.font_manager import findfont
-from shared.results import load_rows, write_csv
+from shared.results import write_csv
 from common import C, RUN, METHODS, MODELS, read, save
 
 dest = RUN / "report"
 dest.mkdir(exist_ok=True)
-rows = load_rows(RUN, MODELS)
+comparison = read(RUN / "comparison.json")
+rows = comparison["rows"]
+timing_note = ("Все модели измерены заново на одной GPU." if comparison["rebench"] else
+               "Ускорение относительно локального SD 2.1 каждой стадии. В таблице показан baseline стадии 1.")
 write_csv(dest / "results.csv", rows)
 
 fig, axes = plt.subplots(1, 2, figsize=(11,4))
@@ -38,7 +41,7 @@ for j, m in enumerate(MODELS):
 grid.save(dest / "grid.png")
 save(dest / "prompts.json", records)
 budget = read(RUN / "budget.json")
-lines = ["# Ускорение генерации изображений", "",
+lines = ["# Ускорение генерации изображений", "", timing_note, "",
          f"SD 2.1 Base и дообучение BK-SDM-Tiny v2. Шагов на метод — {budget['steps']}.",
          f"LAION — {C['train_n']} пар. COCO — {C['eval_n']} подписей. Seed — {C['seed']}.",
          f"DDIM, {C['inference_steps']} шагов, CFG {C['guidance']}, 512×512. CLIP — {C['clip']}.",
@@ -55,7 +58,7 @@ lines += ["", "Ускорение относительно SD 2.1 связано
           "Один seed и малый COCO ограничивают выводы. FID нельзя напрямую сопоставлять с COCO-30k.",
           "", "![Обучение](training.png)", "", "![Первые подписи COCO](grid.png)"]
 (dest / "report.md").write_text("\n".join(lines))
-for name in ["config.json", "budget.json"]:
+for name in ["config.json", "budget.json", "baselines.csv", "revisions.json"]:
     shutil.copyfile(RUN / name, dest / name)
 html_rows = "".join(
     "<tr><td>{model}</td><td>{fid:.2f}</td><td>{clipscore:.2f}</td>"
@@ -85,7 +88,7 @@ td:first-child,th:first-child{{text-align:left}}th{{color:#00665d}}
 <section><h1>Динамика обучения</h1><img src="training.png"></section>
 <section><h1>COCO · {C['eval_n']} подписей</h1><table>
 <tr><th>Метод</th><th>FID ↓</th><th>CLIP ↑</th><th>с/кадр</th><th>GiB</th><th>Ускорение</th></tr>
-{html_rows}</table><p>DDIM · {C['inference_steps']} шагов · 512 × 512 · batch 1 для замера времени</p></section>
+{html_rows}</table><p>DDIM · {C['inference_steps']} шагов · 512 × 512 · batch 1 для замера времени<br>{timing_note}</p></section>
 <section><h1>Одинаковые подписи и шум</h1><img src="grid.png"></section>
 <section><h1>Эффект изменения K</h1>
 <p>Adaptive PLACE относительно PLACE при K = 16</p>

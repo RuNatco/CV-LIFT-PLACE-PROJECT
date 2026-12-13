@@ -1,22 +1,10 @@
-"""Train Adaptive PLACE remotely or locally, evaluate on the benchmark server."""
+"""Independent experiment: SD 2.1 baseline and Adaptive PLACE."""
 from shared.launcher import launch
-from shared.worker import validate_worker
 
 
 def run(ctx):
-    if ctx.mode == "finish":
-        validate_worker(ctx.root)
-    else:
-        ctx.job(0, "check_adaptive", "stage3/adaptive.py")
-        ctx.train(0, "adaptive")
-        if ctx.mode == "worker":
-            validate_worker(ctx.root, seal=True)
-            print("Готово для передачи:", ctx.root / "training/adaptive")
-            return
-    ctx.generate(0, "adaptive")
-    ctx.evaluate(3)
-    ctx.job(0, "report", "stage3/report.py")
-    print(ctx.root / "report/report.md")
+    ctx.job("check_adaptive", "stage3/adaptive.py")
+    ctx.train("adaptive")
 
 
 if __name__ == "__main__":

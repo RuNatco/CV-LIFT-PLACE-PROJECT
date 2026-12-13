@@ -5,6 +5,7 @@ from common import C, ROOT, RUN, save, read
 
 
 def valid(rows, n, seed):
+    rows.sort(key=lambda pair: (pair[0].name, pair[1] or ""))
     random.Random(seed).shuffle(rows)
     selected = []
     for path, caption in rows:

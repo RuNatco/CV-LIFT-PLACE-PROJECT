@@ -21,13 +21,14 @@ def fid_input(images):
 def evaluate(names):
     setup()
     records = read(RUN / "coco.json")
+    revision = read(RUN / "revisions.json")["clip"]
     batch = C["metric_batch"]
     groups = [records[i:i+batch] for i in range(0, len(records), batch)]
     fid = FrechetInceptionDistance(feature=2048, reset_real_features=False).cuda()
     for rows in groups:
         fid.update(fid_input([load(r["path"]) for r in rows]), real=True)
-    processor = CLIPProcessor.from_pretrained(C["clip"])
-    clip = CLIPModel.from_pretrained(C["clip"]).eval().cuda()
+    processor = CLIPProcessor.from_pretrained(C["clip"], revision=revision)
+    clip = CLIPModel.from_pretrained(C["clip"], revision=revision).eval().cuda()
     for name in names:
         assert name in MODELS
         folder = RUN / "images" / name

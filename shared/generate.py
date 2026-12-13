@@ -6,13 +6,14 @@ from diffusers import StableDiffusionPipeline, UNet2DConditionModel, DDIMSchedul
 from common import C, MODELS, RUN, read, save, setup
 
 
-def main(name, bench):
+def main(name, bench, final):
     setup()
     kwargs = {}
     if name != "baseline":
         kwargs["unet"] = UNet2DConditionModel.from_pretrained(
             RUN / "training" / name / "unet", torch_dtype=torch.float16)
     pipe = StableDiffusionPipeline.from_pretrained(C["teacher"], torch_dtype=torch.float16,
+                                                 revision=read(RUN / "revisions.json")["teacher"],
                                                  **kwargs).to("cuda")
     pipe.scheduler = DDIMScheduler.from_config(pipe.scheduler.config)
     pipe.set_progress_bar_config(disable=True)
@@ -25,7 +26,7 @@ def main(name, bench):
                     guidance_scale=C["guidance"], num_inference_steps=C["inference_steps"],
                     eta=0.).images
 
-    if bench:
+    if bench or final:
         for _ in range(3):
             sample(records[:1])
         torch.cuda.synchronize()
@@ -36,7 +37,7 @@ def main(name, bench):
             sample([records[i % len(records)]])
             torch.cuda.synchronize()
             times.append(time.perf_counter() - tic)
-        save(RUN / "benchmark" / f"{name}.json",
+        save(RUN / ("final_benchmark" if final else "benchmark") / f"{name}.json",
              dict(seconds=statistics.median(times), samples=times, gpu=torch.cuda.get_device_name(),
                   peak_gib=torch.cuda.max_memory_allocated() / 2**30,
                   unet_params=sum(p.numel() for p in pipe.unet.parameters())))
@@ -63,5 +64,6 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("name", choices=MODELS)
     p.add_argument("--bench", action="store_true")
+    p.add_argument("--final-bench", action="store_true")
     args = p.parse_args()
-    main(args.name, args.bench)
+    main(args.name, args.bench, args.final_bench)

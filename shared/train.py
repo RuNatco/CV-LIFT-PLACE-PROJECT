@@ -11,8 +11,6 @@ from PIL import Image, ImageOps
 from diffusers import AutoencoderKL, DDPMScheduler, UNet2DConditionModel
 from transformers import CLIPTokenizer, CLIPTextModel
 from common import C, RUN, METHODS, read, save, setup
-from stage1.kd import output_loss
-from shared.worker import train_rows
 
 
 class Pairs(Dataset):
@@ -65,34 +63,35 @@ def features(net):
     return acts
 
 
-def train(method, pilot):
+def train(method):
     if method == "kd":
-        loss_fn = output_loss
+        from stage1.kd import output_loss as loss_fn
     elif method == "adaptive":
         from stage3.adaptive import output_loss as loss_fn
     else:
         from stage2.losses import output_loss as loss_fn
     setup()
-    folder = RUN / ("pilot" if pilot else "training") / method
+    folder = RUN / "training" / method
     folder.mkdir(exist_ok=True, parents=True)
-    total = C["warmup"] + C["pilot"] if pilot else read(RUN / "budget.json")["steps"]
+    total = read(RUN / "budget.json")["steps"]
+    pins = read(RUN / "revisions.json")
     teacher_id = C["teacher"]
-    tokenizer = CLIPTokenizer.from_pretrained(teacher_id, subfolder="tokenizer")
-    data = Pairs(train_rows(RUN), tokenizer)
-    noise_schedule = DDPMScheduler.from_pretrained(teacher_id, subfolder="scheduler")
+    tokenizer = CLIPTokenizer.from_pretrained(teacher_id, revision=pins["teacher"], subfolder="tokenizer")
+    data = Pairs(read(RUN / "train.json"), tokenizer)
+    noise_schedule = DDPMScheduler.from_pretrained(teacher_id, revision=pins["teacher"], subfolder="scheduler")
     def frozen(cls, name):
-        return cls.from_pretrained(teacher_id, subfolder=name, torch_dtype=torch.bfloat16
+        return cls.from_pretrained(teacher_id, revision=pins["teacher"], subfolder=name, torch_dtype=torch.bfloat16
                                    ).requires_grad_(False).eval().cuda()
     vae = frozen(AutoencoderKL, "vae")
     text = frozen(CLIPTextModel, "text_encoder")
     teacher = frozen(UNet2DConditionModel, "unet")
-    student = UNet2DConditionModel.from_pretrained(C["student"], subfolder="unet").train().cuda()
+    student = UNet2DConditionModel.from_pretrained(C["student"], revision=pins["student"], subfolder="unet").train().cuda()
     assert student.config.cross_attention_dim == teacher.config.cross_attention_dim
     tf, sf = features(teacher), features(student)
     opt = torch.optim.AdamW(student.parameters(), lr=C["lr"], fused=True)
     start = 0
     state = folder / "latest.pt"
-    if not pilot and state.exists():
+    if state.exists():
         ck = torch.load(state, map_location="cpu", weights_only=True)
         assert ck["total"] == total
         student.load_state_dict(ck["model"])
@@ -113,7 +112,6 @@ def train(method, pilot):
         writer = csv.writer(f)
         writer.writerows([header, *old])
         torch.cuda.reset_peak_memory_stats()
-        elapsed = 0.
         for step in range(start, total):
             torch.cuda.synchronize()
             tic = time.perf_counter()
@@ -155,26 +153,22 @@ def train(method, pilot):
             opt.step()
             torch.cuda.synchronize()
             duration = time.perf_counter() - tic
-            if step >= C["warmup"]:
-                elapsed += duration
             writer.writerow([step + 1, *stats.tolist(), k, duration])
             f.flush()
             if step % 20 == 0:
                 print(method, step + 1, total, stats.tolist(), duration, flush=True)
-            if not pilot and ((step + 1) % C["save_every"] == 0 or step + 1 == total):
+            if (step + 1) % C["save_every"] == 0 or step + 1 == total:
                 tmp = folder / "next.pt"
                 torch.save(dict(model=student.state_dict(), opt=opt.state_dict(),
                                 step=step+1, total=total), tmp)
                 tmp.replace(state)
-    if not pilot:
-        student.save_pretrained(folder / "unet", safe_serialization=True)
-    save(folder / "done.json", {"steps": total, "s_per_step": elapsed / C["pilot"] if pilot else None,
+    student.save_pretrained(folder / "unet", safe_serialization=True)
+    save(folder / "done.json", {"steps": total,
                                  "peak_gib": torch.cuda.max_memory_allocated() / 2**30})
 
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("method", choices=METHODS)
-    p.add_argument("--pilot", action="store_true")
     args = p.parse_args()
-    train(args.method, args.pilot)
+    train(args.method)

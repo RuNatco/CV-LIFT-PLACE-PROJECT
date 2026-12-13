@@ -7,7 +7,9 @@ import zipfile
 from pathlib import Path
 from urllib.request import urlopen
 
-data = Path(__file__).resolve().parents[1] / "data"
+from common import RUN
+
+data = RUN / "data"
 cache = data / "downloads"
 cache.mkdir(parents=True, exist_ok=True)
 

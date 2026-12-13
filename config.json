@@ -8,8 +8,7 @@
   "train_n": 10000, "eval_n": 500, "seed": 42,
   "micro_batch": 8, "batch": 32, "workers": 4,
   "lr": 0.00001, "feature_weight": 1.0, "output_weight": 1.0,
-  "warmup": 5, "pilot": 100, "seconds_per_run": 18000,
-  "steps": null, "save_every": 500,
+  "steps": 3000, "save_every": 500,
   "inference_steps": 25, "guidance": 7.5, "generation_batch": 4,
   "metric_batch": 16, "bench_n": 50
 }
