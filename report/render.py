@@ -5,7 +5,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from PIL import Image, ImageDraw, ImageFont
 from matplotlib.font_manager import findfont
-from shared.results import write_csv
+from results import write_csv
 from common import C, RUN, METHODS, MODELS, read, save
 
 dest = RUN / "report"

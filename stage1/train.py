@@ -51,7 +51,7 @@ def batches(size, start, stop):
 
 
 def features(net):
-    # Tiny drops the deepest level. Align only shared outer blocks by resolution.
+    # Tiny drops the deepest level. Align only matching outer blocks by resolution.
     acts = {}
     def capture(i):
         def hook(module, inputs, output):
@@ -64,12 +64,7 @@ def features(net):
 
 
 def train(method):
-    if method == "kd":
-        from stage1.kd import output_loss as loss_fn
-    elif method == "adaptive":
-        from stage3.adaptive import output_loss as loss_fn
-    else:
-        from stage2.losses import output_loss as loss_fn
+    from kd import output_loss as loss_fn
     setup()
     folder = RUN / "training" / method
     folder.mkdir(exist_ok=True, parents=True)

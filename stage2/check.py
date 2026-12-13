@@ -1,5 +1,5 @@
 import torch
-from stage2.losses import output_loss
+from losses import output_loss
 
 torch.manual_seed(3)
 x = torch.randn(2, 4, 8, 8, requires_grad=True)

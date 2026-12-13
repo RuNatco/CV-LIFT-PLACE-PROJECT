@@ -4,9 +4,19 @@ import json
 from pathlib import Path
 import shutil
 
-from shared.inputs import write_json
-from shared.launcher import ALL, GROUPS, Run
-from shared.results import load_rows, write_csv
+import os
+import subprocess
+import sys
+from results import load_rows, write_csv
+
+ROOT = Path(__file__).resolve().parent
+GROUPS = {1: ("baseline", "kd"), 2: ("baseline", "lift", "place"),
+          3: ("baseline", "adaptive")}
+ALL = tuple(dict.fromkeys(name for group in GROUPS.values() for name in group))
+
+
+def write_json(path, data):
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=2, allow_nan=False))
 
 
 def read(path):
@@ -59,14 +69,15 @@ def main():
                         parser.error("--rebench требует каталоги стадий с весами U-Net")
                     (folder / "unet").symlink_to(model, target_is_directory=True)
 
-    ctx = Run(dest, args.gpu)
+    env = dict(os.environ, PROJECT_RUN=str(dest), CUDA_VISIBLE_DEVICES=args.gpu)
     if args.rebench:
         for name in ALL:
-            ctx.bench(name, final=True)
+            subprocess.run([sys.executable, str(ROOT / "generate.py"), name, "--final-bench"],
+                           env=env, check=True)
         rows = load_rows(dest, ALL, "final_benchmark")
     write_csv(dest / "baselines.csv", references)
     write_json(dest / "comparison.json", {"rows": rows, "rebench": args.rebench})
-    ctx.job("report", "stage3/report.py")
+    subprocess.run([sys.executable, str(ROOT / "render.py")], env=env, check=True)
     print(dest / "report/report.md")
 
 
