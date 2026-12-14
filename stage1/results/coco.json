@@ -1,0 +1,3002 @@
+[
+  {
+    "text": "A row of United States Army military fighter jets.",
+    "id": 0,
+    "seed": 42,
+    "coco_id": 395849
+  },
+  {
+    "text": "A wooden cutting board topped with veggies and a knife.",
+    "id": 1,
+    "seed": 43,
+    "coco_id": 406616
+  },
+  {
+    "text": "A bottle of water sits on an empty bench.",
+    "id": 2,
+    "seed": 44,
+    "coco_id": 44151
+  },
+  {
+    "text": "A man selling oranges and juice to a bunch of people.",
+    "id": 3,
+    "seed": 45,
+    "coco_id": 472828
+  },
+  {
+    "text": "a kitchen with a refrigerator and tiled floors",
+    "id": 4,
+    "seed": 46,
+    "coco_id": 554523
+  },
+  {
+    "text": "A kite being flown in the blue sky.",
+    "id": 5,
+    "seed": 47,
+    "coco_id": 384476
+  },
+  {
+    "text": "A dog is shown sitting on rocks by the beach.",
+    "id": 6,
+    "seed": 48,
+    "coco_id": 220118
+  },
+  {
+    "text": "A fat gray tiger cat laying on top of  bed up against a pillow.",
+    "id": 7,
+    "seed": 49,
+    "coco_id": 546702
+  },
+  {
+    "text": "Several people helping to load luggage onto a train.",
+    "id": 8,
+    "seed": 50,
+    "coco_id": 159402
+  },
+  {
+    "text": "a computer desk with a laptop another monitor with a keyboard and mouse",
+    "id": 9,
+    "seed": 51,
+    "coco_id": 387098
+  },
+  {
+    "text": "A kitchen sink and part of a stove with a doorway leading into an adjacent room",
+    "id": 10,
+    "seed": 52,
+    "coco_id": 123136
+  },
+  {
+    "text": "A very large cheesy pizza sitting on top of a rack.",
+    "id": 11,
+    "seed": 53,
+    "coco_id": 238806
+  },
+  {
+    "text": "a young woman with a slice of pizza in her mouth",
+    "id": 12,
+    "seed": 54,
+    "coco_id": 58350
+  },
+  {
+    "text": "A balding man with glasses, standing near a bridge.",
+    "id": 13,
+    "seed": 55,
+    "coco_id": 446058
+  },
+  {
+    "text": "A train pulling out of a train station next to train tracks.",
+    "id": 14,
+    "seed": 56,
+    "coco_id": 209221
+  },
+  {
+    "text": "The clear pool stood empty as people stood around nearby.",
+    "id": 15,
+    "seed": 57,
+    "coco_id": 360504
+  },
+  {
+    "text": "A dinner table next to a fire place topped with a vase full of flowers.",
+    "id": 16,
+    "seed": 58,
+    "coco_id": 566012
+  },
+  {
+    "text": "The truck driver hauls an elephant down the highway.",
+    "id": 17,
+    "seed": 59,
+    "coco_id": 2985
+  },
+  {
+    "text": "An elephant in the zoo behind a large fence",
+    "id": 18,
+    "seed": 60,
+    "coco_id": 134555
+  },
+  {
+    "text": "Two elephants that are drinking out of a watering hole.",
+    "id": 19,
+    "seed": 61,
+    "coco_id": 280515
+  },
+  {
+    "text": "A woman in tennis whites is facing forward and clasping a racquet on a tennis court,  while a man in street clothes is standing at the back of the court, looking off to the side.",
+    "id": 20,
+    "seed": 62,
+    "coco_id": 179727
+  },
+  {
+    "text": "A zebra grazing on grass near a river.",
+    "id": 21,
+    "seed": 63,
+    "coco_id": 350488
+  },
+  {
+    "text": "A man in a field works to get a kite off the ground.",
+    "id": 22,
+    "seed": 64,
+    "coco_id": 233848
+  },
+  {
+    "text": "A tall building with set  of two entrances.",
+    "id": 23,
+    "seed": 65,
+    "coco_id": 127984
+  },
+  {
+    "text": "A red and white bus parked under an over pass.",
+    "id": 24,
+    "seed": 66,
+    "coco_id": 121152
+  },
+  {
+    "text": "The road sign says \"East 278 Queens Bronx\"",
+    "id": 25,
+    "seed": 67,
+    "coco_id": 41488
+  },
+  {
+    "text": "a number of people in uniform using cell phones",
+    "id": 26,
+    "seed": 68,
+    "coco_id": 217153
+  },
+  {
+    "text": "Two people ride on horses past a shallow stream.",
+    "id": 27,
+    "seed": 69,
+    "coco_id": 170173
+  },
+  {
+    "text": "A large number of people standing together in a field",
+    "id": 28,
+    "seed": 70,
+    "coco_id": 500844
+  },
+  {
+    "text": "A cat sits on a window sill behind the blinds.",
+    "id": 29,
+    "seed": 71,
+    "coco_id": 296032
+  },
+  {
+    "text": "A picture of a carrot and a knife on a plate.",
+    "id": 30,
+    "seed": 72,
+    "coco_id": 251967
+  },
+  {
+    "text": "A kid sitting in a grassy field outside the water park gnaws on a cellphone.",
+    "id": 31,
+    "seed": 73,
+    "coco_id": 551648
+  },
+  {
+    "text": "A welcome cake for someone on a green table of some sort.",
+    "id": 32,
+    "seed": 74,
+    "coco_id": 321035
+  },
+  {
+    "text": "A parking meter sitting on a sidewalk next to a parked red car.",
+    "id": 33,
+    "seed": 75,
+    "coco_id": 418435
+  },
+  {
+    "text": "a surfer guy wearing sunglasses standing on some rocks holding a surfboard",
+    "id": 34,
+    "seed": 76,
+    "coco_id": 107367
+  },
+  {
+    "text": "a number of large air planes at terminals",
+    "id": 35,
+    "seed": 77,
+    "coco_id": 400507
+  },
+  {
+    "text": "A nice ooking slow cooked chicken sandwich meal",
+    "id": 36,
+    "seed": 78,
+    "coco_id": 462386
+  },
+  {
+    "text": "A table is neatly made with whine glasses.",
+    "id": 37,
+    "seed": 79,
+    "coco_id": 15180
+  },
+  {
+    "text": "a person on a small boat with another boat in the background",
+    "id": 38,
+    "seed": 80,
+    "coco_id": 441023
+  },
+  {
+    "text": "A person on a court with a tennis racket.",
+    "id": 39,
+    "seed": 81,
+    "coco_id": 398798
+  },
+  {
+    "text": "a small boy with a hat playing with a remote",
+    "id": 40,
+    "seed": 82,
+    "coco_id": 245460
+  },
+  {
+    "text": "A person standing by a fence with a sheep.",
+    "id": 41,
+    "seed": 83,
+    "coco_id": 114710
+  },
+  {
+    "text": "Teddy bears dressed up like soldiers in a boat.",
+    "id": 42,
+    "seed": 84,
+    "coco_id": 450762
+  },
+  {
+    "text": "A small stuffed teddy bear sitting on a vase.",
+    "id": 43,
+    "seed": 85,
+    "coco_id": 380299
+  },
+  {
+    "text": "A zebra in the road ahead of a car",
+    "id": 44,
+    "seed": 86,
+    "coco_id": 508218
+  },
+  {
+    "text": "A person sitting at a table with a plate of food.",
+    "id": 45,
+    "seed": 87,
+    "coco_id": 449522
+  },
+  {
+    "text": "Person sitting in chair next to table with large pizza on serving tray.",
+    "id": 46,
+    "seed": 88,
+    "coco_id": 252927
+  },
+  {
+    "text": "A man in a suit tossing a frisbee",
+    "id": 47,
+    "seed": 89,
+    "coco_id": 352582
+  },
+  {
+    "text": "A group of boys are skateboarding on a skateboard ramp.",
+    "id": 48,
+    "seed": 90,
+    "coco_id": 556246
+  },
+  {
+    "text": "A black and brown dog sits on a white rug with a toy donut in front of him.",
+    "id": 49,
+    "seed": 91,
+    "coco_id": 528251
+  },
+  {
+    "text": "A man and woman dragging surf boards through the water",
+    "id": 50,
+    "seed": 92,
+    "coco_id": 383533
+  },
+  {
+    "text": "A dog and a goat with their noses touching at fence.",
+    "id": 51,
+    "seed": 93,
+    "coco_id": 178761
+  },
+  {
+    "text": "a couple of men are playing with a frisbee",
+    "id": 52,
+    "seed": 94,
+    "coco_id": 219487
+  },
+  {
+    "text": "A white teddy bear laying on top of a blue rug.",
+    "id": 53,
+    "seed": 95,
+    "coco_id": 567886
+  },
+  {
+    "text": "A bride and groom cut their wedding cake.",
+    "id": 54,
+    "seed": 96,
+    "coco_id": 564058
+  },
+  {
+    "text": "A very rusty old car near some pretty flowers.",
+    "id": 55,
+    "seed": 97,
+    "coco_id": 369820
+  },
+  {
+    "text": "a person skating on some pieces of wood",
+    "id": 56,
+    "seed": 98,
+    "coco_id": 3553
+  },
+  {
+    "text": "A sandwich and side-dish with fork sitting on table with containers of sauces for dressing.",
+    "id": 57,
+    "seed": 99,
+    "coco_id": 298138
+  },
+  {
+    "text": "A grey cat wearing a tie sitting on a computer desk.",
+    "id": 58,
+    "seed": 100,
+    "coco_id": 36484
+  },
+  {
+    "text": "A living room with some empty couches in it",
+    "id": 59,
+    "seed": 101,
+    "coco_id": 367386
+  },
+  {
+    "text": "A passenger train at the end of a set of tracks in a building .",
+    "id": 60,
+    "seed": 102,
+    "coco_id": 231476
+  },
+  {
+    "text": "a street sign on a city street near some tall bushes",
+    "id": 61,
+    "seed": 103,
+    "coco_id": 431026
+  },
+  {
+    "text": "Two elephants in a herd playing with each other.",
+    "id": 62,
+    "seed": 104,
+    "coco_id": 237797
+  },
+  {
+    "text": "The sun shines through a window into a clean living room with a tile floor.",
+    "id": 63,
+    "seed": 105,
+    "coco_id": 352507
+  },
+  {
+    "text": "a brown cow is laying in a pin",
+    "id": 64,
+    "seed": 106,
+    "coco_id": 376358
+  },
+  {
+    "text": "a man on skis showing a young child how to ski",
+    "id": 65,
+    "seed": 107,
+    "coco_id": 385598
+  },
+  {
+    "text": "a wooden post holds up a sign off of a road",
+    "id": 66,
+    "seed": 108,
+    "coco_id": 79331
+  },
+  {
+    "text": "Two tall giraffes graze on bushes in an open field.",
+    "id": 67,
+    "seed": 109,
+    "coco_id": 394611
+  },
+  {
+    "text": "Guy takes a picture  of his dog in the backseat through his side mirror.",
+    "id": 68,
+    "seed": 110,
+    "coco_id": 421455
+  },
+  {
+    "text": "Someone going down a hill on ski's .",
+    "id": 69,
+    "seed": 111,
+    "coco_id": 192944
+  },
+  {
+    "text": "A man with a saw standing next to a man with his brain exposed.",
+    "id": 70,
+    "seed": 112,
+    "coco_id": 453557
+  },
+  {
+    "text": "An image of indoor restaurant and raining outdoors",
+    "id": 71,
+    "seed": 113,
+    "coco_id": 518914
+  },
+  {
+    "text": "A hotdog is smothered in cheese and mustard and sitting next to onion rings.",
+    "id": 72,
+    "seed": 114,
+    "coco_id": 23448
+  },
+  {
+    "text": "A man is standing next to his ice cream truck.",
+    "id": 73,
+    "seed": 115,
+    "coco_id": 258850
+  },
+  {
+    "text": "A young girl hitting a tennis ball with a .racquet",
+    "id": 74,
+    "seed": 116,
+    "coco_id": 566651
+  },
+  {
+    "text": "A person on skis jumps down a snowy hill.",
+    "id": 75,
+    "seed": 117,
+    "coco_id": 30534
+  },
+  {
+    "text": "A red bus on side of street next to a building.",
+    "id": 76,
+    "seed": 118,
+    "coco_id": 108224
+  },
+  {
+    "text": "A white toilet sitting under a bathroom sink.",
+    "id": 77,
+    "seed": 119,
+    "coco_id": 386786
+  },
+  {
+    "text": "The bow of a wooden sailing ship moored at a dock",
+    "id": 78,
+    "seed": 120,
+    "coco_id": 25748
+  },
+  {
+    "text": "A boy serving a tennis ball on the court",
+    "id": 79,
+    "seed": 121,
+    "coco_id": 498638
+  },
+  {
+    "text": "A tow truck driving past a very old stop sign.",
+    "id": 80,
+    "seed": 122,
+    "coco_id": 110369
+  },
+  {
+    "text": "A fire hydrant with a blue jacket on top of it.",
+    "id": 81,
+    "seed": 123,
+    "coco_id": 5437
+  },
+  {
+    "text": "This plastic container has a piece of mean in it along with some broccoli and mushrooms.",
+    "id": 82,
+    "seed": 124,
+    "coco_id": 125617
+  },
+  {
+    "text": "A double decker bus parked in a bus station next to a baby stroller.",
+    "id": 83,
+    "seed": 125,
+    "coco_id": 494957
+  },
+  {
+    "text": "a room with laptops and headphones resting on tables.",
+    "id": 84,
+    "seed": 126,
+    "coco_id": 188311
+  },
+  {
+    "text": "A woman sitting in a chair beneath a sign saying not to sit there.",
+    "id": 85,
+    "seed": 127,
+    "coco_id": 390292
+  },
+  {
+    "text": "Two television that are sitting on stands in a room.",
+    "id": 86,
+    "seed": 128,
+    "coco_id": 120535
+  },
+  {
+    "text": "A group of people ski over snowy ground.",
+    "id": 87,
+    "seed": 129,
+    "coco_id": 472316
+  },
+  {
+    "text": "A baby elephant walking along a river near a grassy covered shore.",
+    "id": 88,
+    "seed": 130,
+    "coco_id": 214989
+  },
+  {
+    "text": "Black and white photograph of a man sitting at a bench.",
+    "id": 89,
+    "seed": 131,
+    "coco_id": 209222
+  },
+  {
+    "text": "A few people that are standing with skateboards.",
+    "id": 90,
+    "seed": 132,
+    "coco_id": 34597
+  },
+  {
+    "text": "A group of surfboards sitting next to each other on a beach.",
+    "id": 91,
+    "seed": 133,
+    "coco_id": 341409
+  },
+  {
+    "text": "A man walking a dog across a wet street.",
+    "id": 92,
+    "seed": 134,
+    "coco_id": 154053
+  },
+  {
+    "text": "A wooden table with a vase of flowers and a television.",
+    "id": 93,
+    "seed": 135,
+    "coco_id": 166166
+  },
+  {
+    "text": "A close-up of a waffle shaped cone with a banana in it.",
+    "id": 94,
+    "seed": 136,
+    "coco_id": 177246
+  },
+  {
+    "text": "A baby sitting on top of a bed with a bottle of milk.",
+    "id": 95,
+    "seed": 137,
+    "coco_id": 219135
+  },
+  {
+    "text": "A bruised banana sitting next to a cup of coffee.",
+    "id": 96,
+    "seed": 138,
+    "coco_id": 296208
+  },
+  {
+    "text": "An adult polar bear is swimming in the icy water",
+    "id": 97,
+    "seed": 139,
+    "coco_id": 178361
+  },
+  {
+    "text": "a  man shearing the wool off a sheep",
+    "id": 98,
+    "seed": 140,
+    "coco_id": 259513
+  },
+  {
+    "text": "two people riding on top of two horses",
+    "id": 99,
+    "seed": 141,
+    "coco_id": 74309
+  },
+  {
+    "text": "a bird trying to eat out of a bird house",
+    "id": 100,
+    "seed": 142,
+    "coco_id": 169855
+  },
+  {
+    "text": "A man holding a baseball bat during a baseball game.",
+    "id": 101,
+    "seed": 143,
+    "coco_id": 574977
+  },
+  {
+    "text": "A man standing in front of pile of reflective ribbons.",
+    "id": 102,
+    "seed": 144,
+    "coco_id": 335587
+  },
+  {
+    "text": "A man holding a chocolate covered doughnut while sitting in a chair.",
+    "id": 103,
+    "seed": 145,
+    "coco_id": 357385
+  },
+  {
+    "text": "a group of guys sitting around a table eating a meal",
+    "id": 104,
+    "seed": 146,
+    "coco_id": 266601
+  },
+  {
+    "text": "A grey and white bird in a swampy marsh.",
+    "id": 105,
+    "seed": 147,
+    "coco_id": 209063
+  },
+  {
+    "text": "A man standing on a patch of grass near a neon frisbee.",
+    "id": 106,
+    "seed": 148,
+    "coco_id": 99341
+  },
+  {
+    "text": "some kids wearing skiis while in an area with no snow",
+    "id": 107,
+    "seed": 149,
+    "coco_id": 328374
+  },
+  {
+    "text": "a couple of zebras that are running through some grass",
+    "id": 108,
+    "seed": 150,
+    "coco_id": 464872
+  },
+  {
+    "text": "a person sitting on the ground in front of a stove",
+    "id": 109,
+    "seed": 151,
+    "coco_id": 393180
+  },
+  {
+    "text": "A train parked at a train stop next to another train.",
+    "id": 110,
+    "seed": 152,
+    "coco_id": 448410
+  },
+  {
+    "text": "A busy intersection in a city has many tall buildings and advertisements.",
+    "id": 111,
+    "seed": 153,
+    "coco_id": 263177
+  },
+  {
+    "text": "A construction vehicle loading another vehicle onto a flatbed.",
+    "id": 112,
+    "seed": 154,
+    "coco_id": 359314
+  },
+  {
+    "text": "A man is distantly riding the waves on his surf board.",
+    "id": 113,
+    "seed": 155,
+    "coco_id": 203214
+  },
+  {
+    "text": "A view of a bathroom that is clean.",
+    "id": 114,
+    "seed": 156,
+    "coco_id": 570736
+  },
+  {
+    "text": "A yellow and red grain engine passing under train signal lights",
+    "id": 115,
+    "seed": 157,
+    "coco_id": 309802
+  },
+  {
+    "text": "A living room with a fire place and furniture.",
+    "id": 116,
+    "seed": 158,
+    "coco_id": 293804
+  },
+  {
+    "text": "Two big giraffes walking in a grassy area with a baby giraffe.",
+    "id": 117,
+    "seed": 159,
+    "coco_id": 110683
+  },
+  {
+    "text": "A cat on a city street with people.",
+    "id": 118,
+    "seed": 160,
+    "coco_id": 488573
+  },
+  {
+    "text": "Laptop and desktop computers next to each other on a desk.",
+    "id": 119,
+    "seed": 161,
+    "coco_id": 97964
+  },
+  {
+    "text": "A guy jumping with a tennis racket in his hand.",
+    "id": 120,
+    "seed": 162,
+    "coco_id": 415
+  },
+  {
+    "text": "A small girl plays with a soccer ball in the yard",
+    "id": 121,
+    "seed": 163,
+    "coco_id": 29719
+  },
+  {
+    "text": "A large bright yellow boat sits docked near a stairway.",
+    "id": 122,
+    "seed": 164,
+    "coco_id": 529774
+  },
+  {
+    "text": "a male surfer in a yellow top on a white board",
+    "id": 123,
+    "seed": 165,
+    "coco_id": 348631
+  },
+  {
+    "text": "there is a male snowboarder that is in the air",
+    "id": 124,
+    "seed": 166,
+    "coco_id": 505792
+  },
+  {
+    "text": "A barbeque pork sandwich with a tomato on a tray.",
+    "id": 125,
+    "seed": 167,
+    "coco_id": 375341
+  },
+  {
+    "text": "A small dog sitting on a wooden chair.",
+    "id": 126,
+    "seed": 168,
+    "coco_id": 461156
+  },
+  {
+    "text": "A teapot can be used a vase for fresh flowers.",
+    "id": 127,
+    "seed": 169,
+    "coco_id": 392004
+  },
+  {
+    "text": "A fire hydrant is standing in the middle of a parking lot.",
+    "id": 128,
+    "seed": 170,
+    "coco_id": 201732
+  },
+  {
+    "text": "A dog sitting on a sandy beach next to the ocean.",
+    "id": 129,
+    "seed": 171,
+    "coco_id": 94795
+  },
+  {
+    "text": "A street signal with a smiling face for the green light.",
+    "id": 130,
+    "seed": 172,
+    "coco_id": 540180
+  },
+  {
+    "text": "A group of men sitting in front of laptop computers.",
+    "id": 131,
+    "seed": 173,
+    "coco_id": 288290
+  },
+  {
+    "text": "a cat sits next to a remote control",
+    "id": 132,
+    "seed": 174,
+    "coco_id": 188824
+  },
+  {
+    "text": "a plane flying high above the earth",
+    "id": 133,
+    "seed": 175,
+    "coco_id": 327857
+  },
+  {
+    "text": "The teen group is serving pizza and drinks to the younger children.",
+    "id": 134,
+    "seed": 176,
+    "coco_id": 376093
+  },
+  {
+    "text": "A group of three elephants are standing in the water.",
+    "id": 135,
+    "seed": 177,
+    "coco_id": 10449
+  },
+  {
+    "text": "A boat leans sideways as it is sinking into the river.",
+    "id": 136,
+    "seed": 178,
+    "coco_id": 545924
+  },
+  {
+    "text": "A man with white shirt and lose tie with messed up hair.",
+    "id": 137,
+    "seed": 179,
+    "coco_id": 214646
+  },
+  {
+    "text": "A monument of a lion that is in a wall.",
+    "id": 138,
+    "seed": 180,
+    "coco_id": 162692
+  },
+  {
+    "text": "A young woman is laying in bed with a phone.",
+    "id": 139,
+    "seed": 181,
+    "coco_id": 419816
+  },
+  {
+    "text": "A clock tower surrounded by blowing snow in a city.",
+    "id": 140,
+    "seed": 182,
+    "coco_id": 205239
+  },
+  {
+    "text": "A cute little white cat sitting on a keyboard.",
+    "id": 141,
+    "seed": 183,
+    "coco_id": 231895
+  },
+  {
+    "text": "A man sitting on a bench reading in a city.",
+    "id": 142,
+    "seed": 184,
+    "coco_id": 281534
+  },
+  {
+    "text": "Two zebras grazing in the high brown and green grass on the Savannah",
+    "id": 143,
+    "seed": 185,
+    "coco_id": 569674
+  },
+  {
+    "text": "Woman at wooden desk with a glass of finished wine in front",
+    "id": 144,
+    "seed": 186,
+    "coco_id": 237232
+  },
+  {
+    "text": "A kid holding a video game controller in his hand.",
+    "id": 145,
+    "seed": 187,
+    "coco_id": 519193
+  },
+  {
+    "text": "Baseball players in action, one person dressed in green running while the others in white are looking and reaching toward the ball.",
+    "id": 146,
+    "seed": 188,
+    "coco_id": 451879
+  },
+  {
+    "text": "there are two dogs laying in a doggy bed together",
+    "id": 147,
+    "seed": 189,
+    "coco_id": 210958
+  },
+  {
+    "text": "A man holding a glass of wine while wearing a camera around his neck.",
+    "id": 148,
+    "seed": 190,
+    "coco_id": 381332
+  },
+  {
+    "text": "Two brown teddy bears sitting side by side.",
+    "id": 149,
+    "seed": 191,
+    "coco_id": 73118
+  },
+  {
+    "text": "There are many little sandwiches on the plate.",
+    "id": 150,
+    "seed": 192,
+    "coco_id": 195559
+  },
+  {
+    "text": "a bunch of people at a table with food",
+    "id": 151,
+    "seed": 193,
+    "coco_id": 565389
+  },
+  {
+    "text": "a clock that is sitting on top of a table",
+    "id": 152,
+    "seed": 194,
+    "coco_id": 99927
+  },
+  {
+    "text": "Some signs on a street corner near some buildings.",
+    "id": 153,
+    "seed": 195,
+    "coco_id": 502317
+  },
+  {
+    "text": "A man leans down and fixes his snow shoes.",
+    "id": 154,
+    "seed": 196,
+    "coco_id": 332067
+  },
+  {
+    "text": "A sandwich and sauce is placed on a plate at the dinner table.",
+    "id": 155,
+    "seed": 197,
+    "coco_id": 396324
+  },
+  {
+    "text": "A crowd of people walking across a cross walk.",
+    "id": 156,
+    "seed": 198,
+    "coco_id": 575610
+  },
+  {
+    "text": "A street sign that has been modified so the name is changed.",
+    "id": 157,
+    "seed": 199,
+    "coco_id": 44003
+  },
+  {
+    "text": "A person standing in the kitchen holding a ladle above a bowl while reading a book.",
+    "id": 158,
+    "seed": 200,
+    "coco_id": 168775
+  },
+  {
+    "text": "A restroom with three mirrors above two sinks.",
+    "id": 159,
+    "seed": 201,
+    "coco_id": 545597
+  },
+  {
+    "text": "A long yellow and green train traveling past a lot of trees.",
+    "id": 160,
+    "seed": 202,
+    "coco_id": 510343
+  },
+  {
+    "text": "A black cat standing inside of a piece of luggage.",
+    "id": 161,
+    "seed": 203,
+    "coco_id": 51095
+  },
+  {
+    "text": "A bathroom with a white bath tub and a sink.",
+    "id": 162,
+    "seed": 204,
+    "coco_id": 209655
+  },
+  {
+    "text": "Many people are dining at a public restaurant.",
+    "id": 163,
+    "seed": 205,
+    "coco_id": 424247
+  },
+  {
+    "text": "A crowd of people in a waiting area",
+    "id": 164,
+    "seed": 206,
+    "coco_id": 218891
+  },
+  {
+    "text": "The trucks are all parked closely together.",
+    "id": 165,
+    "seed": 207,
+    "coco_id": 313623
+  },
+  {
+    "text": "Paved road with vehicles in one lane and a flock of sheep and goats in the other.",
+    "id": 166,
+    "seed": 208,
+    "coco_id": 276076
+  },
+  {
+    "text": "A man holding a Nintendo Wii controller in front of a TV.",
+    "id": 167,
+    "seed": 209,
+    "coco_id": 346185
+  },
+  {
+    "text": "A person is sleeping on one side of the bed.",
+    "id": 168,
+    "seed": 210,
+    "coco_id": 533462
+  },
+  {
+    "text": "A group of people that are walking down by the ocean.",
+    "id": 169,
+    "seed": 211,
+    "coco_id": 162459
+  },
+  {
+    "text": "Two men in the bed of a pickup truck working on the vehicle.",
+    "id": 170,
+    "seed": 212,
+    "coco_id": 561795
+  },
+  {
+    "text": "A bare kitchen in the midst of a paint job.",
+    "id": 171,
+    "seed": 213,
+    "coco_id": 55544
+  },
+  {
+    "text": "The zebra is looking in the window of that car.",
+    "id": 172,
+    "seed": 214,
+    "coco_id": 236925
+  },
+  {
+    "text": "a small white dog is standing up against a table",
+    "id": 173,
+    "seed": 215,
+    "coco_id": 343680
+  },
+  {
+    "text": "A young man holding a tennis racquet up in the air.",
+    "id": 174,
+    "seed": 216,
+    "coco_id": 339120
+  },
+  {
+    "text": "A tennis player swings a racket in a court.",
+    "id": 175,
+    "seed": 217,
+    "coco_id": 533550
+  },
+  {
+    "text": "a zebra grazes on some green grass next to some trees",
+    "id": 176,
+    "seed": 218,
+    "coco_id": 552902
+  },
+  {
+    "text": "The young couple smiles close beside each other.",
+    "id": 177,
+    "seed": 219,
+    "coco_id": 562347
+  },
+  {
+    "text": "An airplane having maintenance done on the tarmac.",
+    "id": 178,
+    "seed": 220,
+    "coco_id": 547136
+  },
+  {
+    "text": "the portable device is displaying a very important message.",
+    "id": 179,
+    "seed": 221,
+    "coco_id": 332570
+  },
+  {
+    "text": "A surfer ridding a wave crouching down on their surfboard.",
+    "id": 180,
+    "seed": 222,
+    "coco_id": 121154
+  },
+  {
+    "text": "The man has his hand on a rack of small yellow objects.",
+    "id": 181,
+    "seed": 223,
+    "coco_id": 561399
+  },
+  {
+    "text": "A long line a men on bicycles in a race.",
+    "id": 182,
+    "seed": 224,
+    "coco_id": 442726
+  },
+  {
+    "text": "A giant slice of pizza sitting on top of a red tray.",
+    "id": 183,
+    "seed": 225,
+    "coco_id": 337690
+  },
+  {
+    "text": "A group of people sitting on the back of an elephant.",
+    "id": 184,
+    "seed": 226,
+    "coco_id": 260166
+  },
+  {
+    "text": "Two guys on an orange rescue boat near land.",
+    "id": 185,
+    "seed": 227,
+    "coco_id": 371176
+  },
+  {
+    "text": "The tennis player does not know what to expect with the next serve.",
+    "id": 186,
+    "seed": 228,
+    "coco_id": 397279
+  },
+  {
+    "text": "A man is sitting on his motorcycle and ready to go.",
+    "id": 187,
+    "seed": 229,
+    "coco_id": 361964
+  },
+  {
+    "text": "A view of a boat at sea with a lighthouse in the background.",
+    "id": 188,
+    "seed": 230,
+    "coco_id": 537668
+  },
+  {
+    "text": "An view of a major city and cars traveling over a bridge.",
+    "id": 189,
+    "seed": 231,
+    "coco_id": 488789
+  },
+  {
+    "text": "Teddy bear in front of a holly covered object.",
+    "id": 190,
+    "seed": 232,
+    "coco_id": 274803
+  },
+  {
+    "text": "A foggy view of an airplane sitting in a yard.",
+    "id": 191,
+    "seed": 233,
+    "coco_id": 162998
+  },
+  {
+    "text": "A train traveling down the train tracks next to a train station.",
+    "id": 192,
+    "seed": 234,
+    "coco_id": 185903
+  },
+  {
+    "text": "Two boys are playing with a soccer ball.",
+    "id": 193,
+    "seed": 235,
+    "coco_id": 225405
+  },
+  {
+    "text": "A person wearing a red shirt and black pants is guiding a gray horse over a jump.",
+    "id": 194,
+    "seed": 236,
+    "coco_id": 499143
+  },
+  {
+    "text": "a fogy picture with a red light in the back ground",
+    "id": 195,
+    "seed": 237,
+    "coco_id": 699
+  },
+  {
+    "text": "A surfer catches a wave in the ocean.",
+    "id": 196,
+    "seed": 238,
+    "coco_id": 492608
+  },
+  {
+    "text": "an image of a street scene with traffic lights",
+    "id": 197,
+    "seed": 239,
+    "coco_id": 248771
+  },
+  {
+    "text": "A couple of airplanes sitting on top of an airport.",
+    "id": 198,
+    "seed": 240,
+    "coco_id": 188077
+  },
+  {
+    "text": "A red motorcycle on display at a show.",
+    "id": 199,
+    "seed": 241,
+    "coco_id": 117098
+  },
+  {
+    "text": "A dog that is laying it's head on a pillow and the rest of it's body is under a blanket.",
+    "id": 200,
+    "seed": 242,
+    "coco_id": 319142
+  },
+  {
+    "text": "A young girl is watching a movie of some sorts on a flat screen.",
+    "id": 201,
+    "seed": 243,
+    "coco_id": 21365
+  },
+  {
+    "text": "A couple of women standing on a tennis court holding racquets.",
+    "id": 202,
+    "seed": 244,
+    "coco_id": 99990
+  },
+  {
+    "text": "The lady is looking through the bars at a horse.",
+    "id": 203,
+    "seed": 245,
+    "coco_id": 538695
+  },
+  {
+    "text": "a stuffed animal lays inside of a trash can",
+    "id": 204,
+    "seed": 246,
+    "coco_id": 220310
+  },
+  {
+    "text": "A cat resting on the bed with a bedroom",
+    "id": 205,
+    "seed": 247,
+    "coco_id": 273930
+  },
+  {
+    "text": "A train traveling past a brick wall near a tank.",
+    "id": 206,
+    "seed": 248,
+    "coco_id": 509404
+  },
+  {
+    "text": "A blue and black ray holding sandwich, coffee and liquor bottles.",
+    "id": 207,
+    "seed": 249,
+    "coco_id": 463527
+  },
+  {
+    "text": "A computer monitor sitting on top of a wooden table.",
+    "id": 208,
+    "seed": 250,
+    "coco_id": 68814
+  },
+  {
+    "text": "A man wearing a black suit and pink bow tie.",
+    "id": 209,
+    "seed": 251,
+    "coco_id": 297683
+  },
+  {
+    "text": "A young girl eating a slice of pizza.",
+    "id": 210,
+    "seed": 252,
+    "coco_id": 473237
+  },
+  {
+    "text": "A man standing next to a girl eating a piece of cake.",
+    "id": 211,
+    "seed": 253,
+    "coco_id": 248300
+  },
+  {
+    "text": "a mattress with a maroon sheet inside a tent.",
+    "id": 212,
+    "seed": 254,
+    "coco_id": 316019
+  },
+  {
+    "text": "Construction equipment seen at work site in urban area.",
+    "id": 213,
+    "seed": 255,
+    "coco_id": 107641
+  },
+  {
+    "text": "A large jumbo jet with huge wings is on the runway.",
+    "id": 214,
+    "seed": 256,
+    "coco_id": 71123
+  },
+  {
+    "text": "A picture of a very long and tall building.",
+    "id": 215,
+    "seed": 257,
+    "coco_id": 552866
+  },
+  {
+    "text": "Woman stirring boiling pan of food on back burner.",
+    "id": 216,
+    "seed": 258,
+    "coco_id": 461256
+  },
+  {
+    "text": "A photo of an outdoor with many things in the scene.",
+    "id": 217,
+    "seed": 259,
+    "coco_id": 270785
+  },
+  {
+    "text": "A large building with a clock on the front of it.",
+    "id": 218,
+    "seed": 260,
+    "coco_id": 357432
+  },
+  {
+    "text": "A white plate with rice and vegetables with wooden chop sticks.",
+    "id": 219,
+    "seed": 261,
+    "coco_id": 205716
+  },
+  {
+    "text": "A man standing in a park holding onto a camera.",
+    "id": 220,
+    "seed": 262,
+    "coco_id": 260465
+  },
+  {
+    "text": "A man standing on top of a tennis court holding a racquet.",
+    "id": 221,
+    "seed": 263,
+    "coco_id": 273760
+  },
+  {
+    "text": "A herd of elephants walking down a river with people riding on their backs.",
+    "id": 222,
+    "seed": 264,
+    "coco_id": 119641
+  },
+  {
+    "text": "A fire hydrant stands on a corner of a sidewalk.",
+    "id": 223,
+    "seed": 265,
+    "coco_id": 187495
+  },
+  {
+    "text": "A man with a backpack on one ski at the top of a ski lift.",
+    "id": 224,
+    "seed": 266,
+    "coco_id": 512320
+  },
+  {
+    "text": "A kid tossing a blue frisbee towards another kid.",
+    "id": 225,
+    "seed": 267,
+    "coco_id": 153971
+  },
+  {
+    "text": "a living room with a couch and a coffee table",
+    "id": 226,
+    "seed": 268,
+    "coco_id": 445950
+  },
+  {
+    "text": "A toothbrush in a the toothpaste section of a toothbrush holder.",
+    "id": 227,
+    "seed": 269,
+    "coco_id": 518287
+  },
+  {
+    "text": "A night time image of a very wide and crowded city street.",
+    "id": 228,
+    "seed": 270,
+    "coco_id": 194598
+  },
+  {
+    "text": "Rows of sitting benches in old looking church",
+    "id": 229,
+    "seed": 271,
+    "coco_id": 455325
+  },
+  {
+    "text": "A woman on a tennis court playing tennis with a racket.",
+    "id": 230,
+    "seed": 272,
+    "coco_id": 261793
+  },
+  {
+    "text": "A stop sign with graffiti on it nailed to a pole.",
+    "id": 231,
+    "seed": 273,
+    "coco_id": 321308
+  },
+  {
+    "text": "A group of three people riding a ski lift over a snow covered slope.",
+    "id": 232,
+    "seed": 274,
+    "coco_id": 76521
+  },
+  {
+    "text": "A girl with pale skin wearing a hoodie holds up a toothbrush.",
+    "id": 233,
+    "seed": 275,
+    "coco_id": 504621
+  },
+  {
+    "text": "A bathroom showing the bathtub and the sink and mirror.",
+    "id": 234,
+    "seed": 276,
+    "coco_id": 78035
+  },
+  {
+    "text": "A group of people that are standing in the grass.",
+    "id": 235,
+    "seed": 277,
+    "coco_id": 281315
+  },
+  {
+    "text": "Steam rising from a hot plate of vegetables.",
+    "id": 236,
+    "seed": 278,
+    "coco_id": 132706
+  },
+  {
+    "text": "A mountain area with rocks and grass, and a large ram standing in the grass.",
+    "id": 237,
+    "seed": 279,
+    "coco_id": 58933
+  },
+  {
+    "text": "Kites being flown by a crowd of young children on a cloudy day.",
+    "id": 238,
+    "seed": 280,
+    "coco_id": 284749
+  },
+  {
+    "text": "a kitchen that has a sink and a stove in it",
+    "id": 239,
+    "seed": 281,
+    "coco_id": 274017
+  },
+  {
+    "text": "A man wearing a helmet while holding a line.",
+    "id": 240,
+    "seed": 282,
+    "coco_id": 475218
+  },
+  {
+    "text": "A small clock sitting in the middle of a side walk.",
+    "id": 241,
+    "seed": 283,
+    "coco_id": 300855
+  },
+  {
+    "text": "A bathroom with a white toilet sitting next to a bath tub and a sink.",
+    "id": 242,
+    "seed": 284,
+    "coco_id": 338098
+  },
+  {
+    "text": "A person is wading ashore near three fishing boats.",
+    "id": 243,
+    "seed": 285,
+    "coco_id": 291672
+  },
+  {
+    "text": "A banana tree with an unripened clump of bananas hanging from a tree vine.",
+    "id": 244,
+    "seed": 286,
+    "coco_id": 206618
+  },
+  {
+    "text": "The reflection of a woman carrying a bag over each shoulder in a mirror.",
+    "id": 245,
+    "seed": 287,
+    "coco_id": 242189
+  },
+  {
+    "text": "A long row of nice looking chairs in the sand.",
+    "id": 246,
+    "seed": 288,
+    "coco_id": 481130
+  },
+  {
+    "text": "A painting of a woman holding a blue frisbee.",
+    "id": 247,
+    "seed": 289,
+    "coco_id": 25293
+  },
+  {
+    "text": "The two zebra are surrounded by a herd of deer.",
+    "id": 248,
+    "seed": 290,
+    "coco_id": 572028
+  },
+  {
+    "text": "The eater enjoys the hot dog decorated with the pickle.",
+    "id": 249,
+    "seed": 291,
+    "coco_id": 172995
+  },
+  {
+    "text": "A bus coming around the corner on a city street.",
+    "id": 250,
+    "seed": 292,
+    "coco_id": 233727
+  },
+  {
+    "text": "A woman holding up a chocolate doughnut with icing on top of it.",
+    "id": 251,
+    "seed": 293,
+    "coco_id": 560470
+  },
+  {
+    "text": "A kitchen filled with wooden cabinets and a white refrigerator.",
+    "id": 252,
+    "seed": 294,
+    "coco_id": 306108
+  },
+  {
+    "text": "A car that is outside in the dirt.",
+    "id": 253,
+    "seed": 295,
+    "coco_id": 363887
+  },
+  {
+    "text": "A person leaning hard into a turn on a downhill ski course.",
+    "id": 254,
+    "seed": 296,
+    "coco_id": 473121
+  },
+  {
+    "text": "A advertising billboard next to a street light at night.",
+    "id": 255,
+    "seed": 297,
+    "coco_id": 172702
+  },
+  {
+    "text": "A group of planes flying in sequence in the sky.",
+    "id": 256,
+    "seed": 298,
+    "coco_id": 513098
+  },
+  {
+    "text": "A young man riding a skateboard in a parking lot.",
+    "id": 257,
+    "seed": 299,
+    "coco_id": 164475
+  },
+  {
+    "text": "a person holding an open umbrella with words written on it",
+    "id": 258,
+    "seed": 300,
+    "coco_id": 340047
+  },
+  {
+    "text": "The bear likes to swim in the water.",
+    "id": 259,
+    "seed": 301,
+    "coco_id": 301344
+  },
+  {
+    "text": "A few people are getting to know one another in affection.",
+    "id": 260,
+    "seed": 302,
+    "coco_id": 293425
+  },
+  {
+    "text": "a child on a couch using a laptop",
+    "id": 261,
+    "seed": 303,
+    "coco_id": 438531
+  },
+  {
+    "text": "there is a very tall tower that has a clock on it",
+    "id": 262,
+    "seed": 304,
+    "coco_id": 556240
+  },
+  {
+    "text": "An assortment of fruits and vegetable all set together",
+    "id": 263,
+    "seed": 305,
+    "coco_id": 23781
+  },
+  {
+    "text": "The police have several motorcycles parked together outside.",
+    "id": 264,
+    "seed": 306,
+    "coco_id": 375892
+  },
+  {
+    "text": "A grey motorcycle on dirt road next to a building.",
+    "id": 265,
+    "seed": 307,
+    "coco_id": 462756
+  },
+  {
+    "text": "A man is taking a bite from a piece of pizza",
+    "id": 266,
+    "seed": 308,
+    "coco_id": 221932
+  },
+  {
+    "text": "A baby girl with beautiful blue eyes standing next to a brown teddy bear.",
+    "id": 267,
+    "seed": 309,
+    "coco_id": 2839
+  },
+  {
+    "text": "A television sits on a cabinet in a room.",
+    "id": 268,
+    "seed": 310,
+    "coco_id": 155142
+  },
+  {
+    "text": "A picture of a polar bear resting on a rock in his exhibit.",
+    "id": 269,
+    "seed": 311,
+    "coco_id": 407368
+  },
+  {
+    "text": "A train traveling under a rusted bridge on top of tracks.",
+    "id": 270,
+    "seed": 312,
+    "coco_id": 539143
+  },
+  {
+    "text": "A large two layer cake elaborately decorated with a train..",
+    "id": 271,
+    "seed": 313,
+    "coco_id": 436722
+  },
+  {
+    "text": "A picture of a group of fighter jets flying together.",
+    "id": 272,
+    "seed": 314,
+    "coco_id": 230232
+  },
+  {
+    "text": "A man poses with a yellow bicycle and a banana.",
+    "id": 273,
+    "seed": 315,
+    "coco_id": 521197
+  },
+  {
+    "text": "A picture of people is on the floor near a urinal.",
+    "id": 274,
+    "seed": 316,
+    "coco_id": 56350
+  },
+  {
+    "text": "A small bird sitting on a beach next to the ocean.",
+    "id": 275,
+    "seed": 317,
+    "coco_id": 123598
+  },
+  {
+    "text": "A person extending a white plate holding a sandwich.",
+    "id": 276,
+    "seed": 318,
+    "coco_id": 227582
+  },
+  {
+    "text": "Two airplanes release smoke while flying near each other.",
+    "id": 277,
+    "seed": 319,
+    "coco_id": 215815
+  },
+  {
+    "text": "A bowl of carrots and green beans with a spoon.",
+    "id": 278,
+    "seed": 320,
+    "coco_id": 463961
+  },
+  {
+    "text": "a small gray and black raccoon and some broccoli",
+    "id": 279,
+    "seed": 321,
+    "coco_id": 38294
+  },
+  {
+    "text": "A fire hydrant next to a low brick wall.",
+    "id": 280,
+    "seed": 322,
+    "coco_id": 308167
+  },
+  {
+    "text": "Motor bike taking a fast turn on a track.",
+    "id": 281,
+    "seed": 323,
+    "coco_id": 441841
+  },
+  {
+    "text": "A person is holding a tennis racket on a tennis court.",
+    "id": 282,
+    "seed": 324,
+    "coco_id": 553859
+  },
+  {
+    "text": "Two street signs are shown against more buildings.",
+    "id": 283,
+    "seed": 325,
+    "coco_id": 13466
+  },
+  {
+    "text": "A group of children sit at a craft table.",
+    "id": 284,
+    "seed": 326,
+    "coco_id": 513765
+  },
+  {
+    "text": "A couple is standing by a picnic bench under an umbrella.",
+    "id": 285,
+    "seed": 327,
+    "coco_id": 463454
+  },
+  {
+    "text": "A zebra in a shed with a container next to it",
+    "id": 286,
+    "seed": 328,
+    "coco_id": 565691
+  },
+  {
+    "text": "A elephant running after a dog on a mud flat.",
+    "id": 287,
+    "seed": 329,
+    "coco_id": 237864
+  },
+  {
+    "text": "The baby lamb is standing on green grass.",
+    "id": 288,
+    "seed": 330,
+    "coco_id": 399957
+  },
+  {
+    "text": "BLACK, BLUE, WHITE, RED, ORANGE RED AND YELLOW AIRPLANE",
+    "id": 289,
+    "seed": 331,
+    "coco_id": 570349
+  },
+  {
+    "text": "A plate with a vegetable filled pita sandwich, french fries and tartar sauce.",
+    "id": 290,
+    "seed": 332,
+    "coco_id": 216194
+  },
+  {
+    "text": "Photo of airplane wing as the plane flies in the blue sky.",
+    "id": 291,
+    "seed": 333,
+    "coco_id": 355057
+  },
+  {
+    "text": "a man in a leather jacket talking on a cell phone.",
+    "id": 292,
+    "seed": 334,
+    "coco_id": 252738
+  },
+  {
+    "text": "a double deckered bus on a city street near a building",
+    "id": 293,
+    "seed": 335,
+    "coco_id": 412349
+  },
+  {
+    "text": "A claw foot bathtub stands in the middle of a pristine white bathroom.",
+    "id": 294,
+    "seed": 336,
+    "coco_id": 573993
+  },
+  {
+    "text": "A table topped with lots of flowers in gold vases.",
+    "id": 295,
+    "seed": 337,
+    "coco_id": 447087
+  },
+  {
+    "text": "An umbrella and rain boots sitting on a rug in a corner.",
+    "id": 296,
+    "seed": 338,
+    "coco_id": 222991
+  },
+  {
+    "text": "A bunch of vehicles that are in the street.",
+    "id": 297,
+    "seed": 339,
+    "coco_id": 194331
+  },
+  {
+    "text": "A black and silver computer mouse with a black background.",
+    "id": 298,
+    "seed": 340,
+    "coco_id": 443723
+  },
+  {
+    "text": "a white bed pillow window and some trees",
+    "id": 299,
+    "seed": 341,
+    "coco_id": 556426
+  },
+  {
+    "text": "A person holding hot dogs at a basketball game.",
+    "id": 300,
+    "seed": 342,
+    "coco_id": 275834
+  },
+  {
+    "text": "a little teddy bear stands on a table next to a chocolate dessert",
+    "id": 301,
+    "seed": 343,
+    "coco_id": 73453
+  },
+  {
+    "text": "A black cat laying on top of a piece of luggage.",
+    "id": 302,
+    "seed": 344,
+    "coco_id": 535080
+  },
+  {
+    "text": "A person driving while eating a slice of pizza.",
+    "id": 303,
+    "seed": 345,
+    "coco_id": 467135
+  },
+  {
+    "text": "An emo girl holding a smart phone with a shaved head.",
+    "id": 304,
+    "seed": 346,
+    "coco_id": 202001
+  },
+  {
+    "text": "a teddy bear wearing a white shirt and green apron",
+    "id": 305,
+    "seed": 347,
+    "coco_id": 220528
+  },
+  {
+    "text": "a toilet with writing under the lid",
+    "id": 306,
+    "seed": 348,
+    "coco_id": 243495
+  },
+  {
+    "text": "a very big bus moving on the street with no people",
+    "id": 307,
+    "seed": 349,
+    "coco_id": 523195
+  },
+  {
+    "text": "Dog lying on bottom of enclosed area with people.",
+    "id": 308,
+    "seed": 350,
+    "coco_id": 30667
+  },
+  {
+    "text": "a close up of a dog laying on a bed",
+    "id": 309,
+    "seed": 351,
+    "coco_id": 530624
+  },
+  {
+    "text": "A man in a blue outfit holding a white frisbee.",
+    "id": 310,
+    "seed": 352,
+    "coco_id": 32400
+  },
+  {
+    "text": "a group of men working the kitchen behind a counter top",
+    "id": 311,
+    "seed": 353,
+    "coco_id": 476335
+  },
+  {
+    "text": "A little kid riding a green skateboard with yellow wheels.",
+    "id": 312,
+    "seed": 354,
+    "coco_id": 122766
+  },
+  {
+    "text": "A sign is welcoming vehicles to the business being advertised",
+    "id": 313,
+    "seed": 355,
+    "coco_id": 488788
+  },
+  {
+    "text": "A train trailing a plume of white smoke crosses a bridge.",
+    "id": 314,
+    "seed": 356,
+    "coco_id": 406377
+  },
+  {
+    "text": "Several shots of a man in various positions with a tennis racquet.",
+    "id": 315,
+    "seed": 357,
+    "coco_id": 13904
+  },
+  {
+    "text": "A person is hitting a ball with a racket",
+    "id": 316,
+    "seed": 358,
+    "coco_id": 389986
+  },
+  {
+    "text": "A very neatly kept retro 1969s looking living room set.",
+    "id": 317,
+    "seed": 359,
+    "coco_id": 531622
+  },
+  {
+    "text": "A guy is skateboarding through cones on a street.",
+    "id": 318,
+    "seed": 360,
+    "coco_id": 523957
+  },
+  {
+    "text": "Two urinals in wall with a white divider.",
+    "id": 319,
+    "seed": 361,
+    "coco_id": 104015
+  },
+  {
+    "text": "A miniature telephone on a table with a raw broccoli tree",
+    "id": 320,
+    "seed": 362,
+    "coco_id": 371506
+  },
+  {
+    "text": "A man riding skis on a snow covered ski slope.",
+    "id": 321,
+    "seed": 363,
+    "coco_id": 368528
+  },
+  {
+    "text": "Four bears standing on a fallen tree outside.",
+    "id": 322,
+    "seed": 364,
+    "coco_id": 357219
+  },
+  {
+    "text": "The hitchhiker is waiting for the next available ride.",
+    "id": 323,
+    "seed": 365,
+    "coco_id": 279818
+  },
+  {
+    "text": "The woman has her cellphone strapped to her head using a rubber band.",
+    "id": 324,
+    "seed": 366,
+    "coco_id": 174503
+  },
+  {
+    "text": "A skateboarder doing a trick in the air.",
+    "id": 325,
+    "seed": 367,
+    "coco_id": 203239
+  },
+  {
+    "text": "an image of a subway bus going thru the subway station",
+    "id": 326,
+    "seed": 368,
+    "coco_id": 482978
+  },
+  {
+    "text": "A shot of a road in a city with a no peddling sign.",
+    "id": 327,
+    "seed": 369,
+    "coco_id": 521141
+  },
+  {
+    "text": "a hotdog on a bun with a pickle and brown mustard",
+    "id": 328,
+    "seed": 370,
+    "coco_id": 63290
+  },
+  {
+    "text": "a small white plate with a slice of pizza on it",
+    "id": 329,
+    "seed": 371,
+    "coco_id": 264017
+  },
+  {
+    "text": "A man on a bicycle passing by a taxi.",
+    "id": 330,
+    "seed": 372,
+    "coco_id": 215867
+  },
+  {
+    "text": "A tennis player winds up to hit a serve to her opponent.",
+    "id": 331,
+    "seed": 373,
+    "coco_id": 4175
+  },
+  {
+    "text": "a shirtless male skateboarder is doing a trick",
+    "id": 332,
+    "seed": 374,
+    "coco_id": 531815
+  },
+  {
+    "text": "a man sits on a toilet in a bathroom.",
+    "id": 333,
+    "seed": 375,
+    "coco_id": 73009
+  },
+  {
+    "text": "One of the three giraffe is eating from a tree.",
+    "id": 334,
+    "seed": 376,
+    "coco_id": 28508
+  },
+  {
+    "text": "a young person riding a surf board on a wave",
+    "id": 335,
+    "seed": 377,
+    "coco_id": 443053
+  },
+  {
+    "text": "A beautiful woman sitting in a blue chair writing a paper.",
+    "id": 336,
+    "seed": 378,
+    "coco_id": 48575
+  },
+  {
+    "text": "A man in patterned jacket standing on ski slope.",
+    "id": 337,
+    "seed": 379,
+    "coco_id": 165986
+  },
+  {
+    "text": "A small white cat sitting on top of a laptop.",
+    "id": 338,
+    "seed": 380,
+    "coco_id": 446352
+  },
+  {
+    "text": "A small boy on a skate board on a ramp.",
+    "id": 339,
+    "seed": 381,
+    "coco_id": 72944
+  },
+  {
+    "text": "Flowers in a glass vase with traffic in the background .",
+    "id": 340,
+    "seed": 382,
+    "coco_id": 207072
+  },
+  {
+    "text": "Many skateboarders going down a very wide city street.",
+    "id": 341,
+    "seed": 383,
+    "coco_id": 145295
+  },
+  {
+    "text": "an image of a public bathroom scene with colorful decor",
+    "id": 342,
+    "seed": 384,
+    "coco_id": 210467
+  },
+  {
+    "text": "A chick inside of an oven covered in herbs and seasoning.",
+    "id": 343,
+    "seed": 385,
+    "coco_id": 150244
+  },
+  {
+    "text": "A crowd of people standing below a gray cloudy sky.",
+    "id": 344,
+    "seed": 386,
+    "coco_id": 256672
+  },
+  {
+    "text": "A person riding skis along a snow covered road.",
+    "id": 345,
+    "seed": 387,
+    "coco_id": 338678
+  },
+  {
+    "text": "A bunch of lambs standing around in a field behind a fence.",
+    "id": 346,
+    "seed": 388,
+    "coco_id": 45467
+  },
+  {
+    "text": "The man is posing for a picture with his snowboard.",
+    "id": 347,
+    "seed": 389,
+    "coco_id": 326128
+  },
+  {
+    "text": "A woman sitting on a bench holding a cookie in front of her face.",
+    "id": 348,
+    "seed": 390,
+    "coco_id": 258433
+  },
+  {
+    "text": "A cat on a pet bed looking at a laptop.",
+    "id": 349,
+    "seed": 391,
+    "coco_id": 369208
+  },
+  {
+    "text": "there is a very large video game control being held",
+    "id": 350,
+    "seed": 392,
+    "coco_id": 534533
+  },
+  {
+    "text": "An airplane is flying against a partly cloudy sky.",
+    "id": 351,
+    "seed": 393,
+    "coco_id": 69584
+  },
+  {
+    "text": "A man with a blue surfboard rides a very small wave.",
+    "id": 352,
+    "seed": 394,
+    "coco_id": 251370
+  },
+  {
+    "text": "People are throwing a frisbee in the grass near houses.",
+    "id": 353,
+    "seed": 395,
+    "coco_id": 28676
+  },
+  {
+    "text": "The woman is dipping food out of the pot to eat.",
+    "id": 354,
+    "seed": 396,
+    "coco_id": 54654
+  },
+  {
+    "text": "A polar bear walking down the snow in the day.",
+    "id": 355,
+    "seed": 397,
+    "coco_id": 81081
+  },
+  {
+    "text": "A mouse sitting on book, with a Microsoft logo on it.",
+    "id": 356,
+    "seed": 398,
+    "coco_id": 16606
+  },
+  {
+    "text": "A person walking across a street in the rain.",
+    "id": 357,
+    "seed": 399,
+    "coco_id": 157019
+  },
+  {
+    "text": "A man lays on his bed with two cats and a laptop.",
+    "id": 358,
+    "seed": 400,
+    "coco_id": 559388
+  },
+  {
+    "text": "A view of Big Ben from over the water, during the day.",
+    "id": 359,
+    "seed": 401,
+    "coco_id": 466273
+  },
+  {
+    "text": "A woman staniding on the shore holding two umbrellas.",
+    "id": 360,
+    "seed": 402,
+    "coco_id": 32965
+  },
+  {
+    "text": "a guy holding a fork sitting in front of his birthday cake",
+    "id": 361,
+    "seed": 403,
+    "coco_id": 421231
+  },
+  {
+    "text": "A toilet with a light blue cover next to a shower.",
+    "id": 362,
+    "seed": 404,
+    "coco_id": 257660
+  },
+  {
+    "text": "A woman standing on a tennis court holding a racquet.",
+    "id": 363,
+    "seed": 405,
+    "coco_id": 104585
+  },
+  {
+    "text": "A baseball player scratching his balls while he stands on the field.",
+    "id": 364,
+    "seed": 406,
+    "coco_id": 10644
+  },
+  {
+    "text": "A merry go round with lots of colorful giraffe and other animals.",
+    "id": 365,
+    "seed": 407,
+    "coco_id": 82138
+  },
+  {
+    "text": "A man holding a tennis racket running to hit the ball.",
+    "id": 366,
+    "seed": 408,
+    "coco_id": 345838
+  },
+  {
+    "text": "A clock tower is in the middle of some grass.",
+    "id": 367,
+    "seed": 409,
+    "coco_id": 8498
+  },
+  {
+    "text": "A giraffe caged in while grass falling from his mouth.",
+    "id": 368,
+    "seed": 410,
+    "coco_id": 301981
+  },
+  {
+    "text": "An open laptop computer sitting on top of a desk.",
+    "id": 369,
+    "seed": 411,
+    "coco_id": 403107
+  },
+  {
+    "text": "People are sitting and eating various foods in front of a blue building.",
+    "id": 370,
+    "seed": 412,
+    "coco_id": 462687
+  },
+  {
+    "text": "A bunch of kids sitting on the grass outside during a sunny day.",
+    "id": 371,
+    "seed": 413,
+    "coco_id": 336862
+  },
+  {
+    "text": "A political candidate advertisement on the side of a coach bus.",
+    "id": 372,
+    "seed": 414,
+    "coco_id": 143931
+  },
+  {
+    "text": "Some pans and kitchen spoons hang from hooks on a ceiling rack.",
+    "id": 373,
+    "seed": 415,
+    "coco_id": 337403
+  },
+  {
+    "text": "a person in a kitchen preparing food on a pan",
+    "id": 374,
+    "seed": 416,
+    "coco_id": 42620
+  },
+  {
+    "text": "A girl with blue hair is taking a self portrait.",
+    "id": 375,
+    "seed": 417,
+    "coco_id": 16598
+  },
+  {
+    "text": "A table with  a bottle of water and slice of pizza",
+    "id": 376,
+    "seed": 418,
+    "coco_id": 384671
+  },
+  {
+    "text": "Train conductor standing on a moving train next to some trees.",
+    "id": 377,
+    "seed": 419,
+    "coco_id": 214468
+  },
+  {
+    "text": "An man taking a picture of a sink through a mirror.",
+    "id": 378,
+    "seed": 420,
+    "coco_id": 306404
+  },
+  {
+    "text": "A field full of people and a colorful kite.",
+    "id": 379,
+    "seed": 421,
+    "coco_id": 311310
+  },
+  {
+    "text": "a group of men singing at a concert",
+    "id": 380,
+    "seed": 422,
+    "coco_id": 256199
+  },
+  {
+    "text": "The view from the inside of a jetliner looking out over the earth.",
+    "id": 381,
+    "seed": 423,
+    "coco_id": 36478
+  },
+  {
+    "text": "A fire hydrant and some cars on a street.",
+    "id": 382,
+    "seed": 424,
+    "coco_id": 376284
+  },
+  {
+    "text": "The person in an apron is arranging boxes of fruit.",
+    "id": 383,
+    "seed": 425,
+    "coco_id": 361572
+  },
+  {
+    "text": "A female tennis player smiles as she hits the ball.",
+    "id": 384,
+    "seed": 426,
+    "coco_id": 290618
+  },
+  {
+    "text": "A man holding a surfboard next to a wave filled body of water.",
+    "id": 385,
+    "seed": 427,
+    "coco_id": 455633
+  },
+  {
+    "text": "Baseball batter gets ready for the pitch during the game.",
+    "id": 386,
+    "seed": 428,
+    "coco_id": 561386
+  },
+  {
+    "text": "A group of cows are grazing on the grass.",
+    "id": 387,
+    "seed": 429,
+    "coco_id": 191919
+  },
+  {
+    "text": "A tray topped with lots of breakfast foods.",
+    "id": 388,
+    "seed": 430,
+    "coco_id": 520012
+  },
+  {
+    "text": "One guy is showing another guy the intricacies of the Wii.",
+    "id": 389,
+    "seed": 431,
+    "coco_id": 556193
+  },
+  {
+    "text": "A finger pointing to a blemish on a green piece of fruit",
+    "id": 390,
+    "seed": 432,
+    "coco_id": 315974
+  },
+  {
+    "text": "Two teddy ears are hanging in a window.",
+    "id": 391,
+    "seed": 433,
+    "coco_id": 276921
+  },
+  {
+    "text": "A brown cow standing on the side of a road.",
+    "id": 392,
+    "seed": 434,
+    "coco_id": 230262
+  },
+  {
+    "text": "a dog carrying a bird in its mouth",
+    "id": 393,
+    "seed": 435,
+    "coco_id": 374564
+  },
+  {
+    "text": "Entryway to a building with people entering and exiting.",
+    "id": 394,
+    "seed": 436,
+    "coco_id": 401240
+  },
+  {
+    "text": "Black and white photo of a cat surrounded by kitchen knives",
+    "id": 395,
+    "seed": 437,
+    "coco_id": 321014
+  },
+  {
+    "text": "An elephant walking across a lush grass covered field.",
+    "id": 396,
+    "seed": 438,
+    "coco_id": 143221
+  },
+  {
+    "text": "An open laptop computer sitting on top of a bed next to a mouse.",
+    "id": 397,
+    "seed": 439,
+    "coco_id": 395344
+  },
+  {
+    "text": "A guy is skiing there is a lot of snow .",
+    "id": 398,
+    "seed": 440,
+    "coco_id": 570060
+  },
+  {
+    "text": "a white vase with a blue and yellow bird",
+    "id": 399,
+    "seed": 441,
+    "coco_id": 498555
+  },
+  {
+    "text": "A guy and some friends standing around with longboards.",
+    "id": 400,
+    "seed": 442,
+    "coco_id": 371058
+  },
+  {
+    "text": "A cat is looking into a Christmas cup on a counter.",
+    "id": 401,
+    "seed": 443,
+    "coco_id": 200492
+  },
+  {
+    "text": "The water the boat is in is reflecting the sun.",
+    "id": 402,
+    "seed": 444,
+    "coco_id": 107216
+  },
+  {
+    "text": "Black and white photograph of people at train station.",
+    "id": 403,
+    "seed": 445,
+    "coco_id": 27897
+  },
+  {
+    "text": "A polar bear sticks its head in another polar bear's butt.",
+    "id": 404,
+    "seed": 446,
+    "coco_id": 62540
+  },
+  {
+    "text": "A woman sitting in a car holding a small white dog.",
+    "id": 405,
+    "seed": 447,
+    "coco_id": 227227
+  },
+  {
+    "text": "A man sitting on a couch with a dog on his lap",
+    "id": 406,
+    "seed": 448,
+    "coco_id": 504900
+  },
+  {
+    "text": "a stuffed animal and a figurine are sitting on a bench and water",
+    "id": 407,
+    "seed": 449,
+    "coco_id": 418933
+  },
+  {
+    "text": "A red fire hydrant sitting in the middle of the grass.",
+    "id": 408,
+    "seed": 450,
+    "coco_id": 129592
+  },
+  {
+    "text": "In this living room the television is on, a dog is sleeping on the floor, and snacks are on the coffee table.",
+    "id": 409,
+    "seed": 451,
+    "coco_id": 198518
+  },
+  {
+    "text": "A living room with many chairs and couches.",
+    "id": 410,
+    "seed": 452,
+    "coco_id": 290289
+  },
+  {
+    "text": "a couple of red light and a green light",
+    "id": 411,
+    "seed": 453,
+    "coco_id": 463048
+  },
+  {
+    "text": "A statue of a man with a walking stick is draped with a flower garland and a teddy bear in his hand.",
+    "id": 412,
+    "seed": 454,
+    "coco_id": 209763
+  },
+  {
+    "text": "A bunch of yellow and red apples are shining.",
+    "id": 413,
+    "seed": 455,
+    "coco_id": 510898
+  },
+  {
+    "text": "A bathroom with a sink, toilet and safety rails.",
+    "id": 414,
+    "seed": 456,
+    "coco_id": 382542
+  },
+  {
+    "text": "A slice of pizza is on this plate.",
+    "id": 415,
+    "seed": 457,
+    "coco_id": 367597
+  },
+  {
+    "text": "A cooler with several bottles of S. Pellegrino sparkling water.",
+    "id": 416,
+    "seed": 458,
+    "coco_id": 8876
+  },
+  {
+    "text": "there is two picture of a giraffe in the wild",
+    "id": 417,
+    "seed": 459,
+    "coco_id": 346265
+  },
+  {
+    "text": "Someone is standing near a train that is parked.",
+    "id": 418,
+    "seed": 460,
+    "coco_id": 186624
+  },
+  {
+    "text": "A road with traffic lights, street lights and cars",
+    "id": 419,
+    "seed": 461,
+    "coco_id": 513646
+  },
+  {
+    "text": "An extravagant bedroom with focus on the chandelier.",
+    "id": 420,
+    "seed": 462,
+    "coco_id": 271864
+  },
+  {
+    "text": "A yellow clock that is on the floor.",
+    "id": 421,
+    "seed": 463,
+    "coco_id": 109753
+  },
+  {
+    "text": "a traffic motorcycle cop waits to give a ticket",
+    "id": 422,
+    "seed": 464,
+    "coco_id": 230008
+  },
+  {
+    "text": "A head-on shot of a stone building labelled \"Scalextric Palau\"",
+    "id": 423,
+    "seed": 465,
+    "coco_id": 256590
+  },
+  {
+    "text": "The cat is standing by the rocking chair in the living room.",
+    "id": 424,
+    "seed": 466,
+    "coco_id": 15567
+  },
+  {
+    "text": "An elephant is standing outside of the water while the others are inside.",
+    "id": 425,
+    "seed": 467,
+    "coco_id": 384718
+  },
+  {
+    "text": "A stop sign is lit up in the dark of night.",
+    "id": 426,
+    "seed": 468,
+    "coco_id": 122745
+  },
+  {
+    "text": "Two young people laying in two beds in a bedroom under blankets.",
+    "id": 427,
+    "seed": 469,
+    "coco_id": 29793
+  },
+  {
+    "text": "A chef in a kitchen standing next to a counter with jars and containers.",
+    "id": 428,
+    "seed": 470,
+    "coco_id": 465877
+  },
+  {
+    "text": "Two sandwiches cut in half sitting on top of a white plate.",
+    "id": 429,
+    "seed": 471,
+    "coco_id": 227985
+  },
+  {
+    "text": "A red car traveling down a road under construction.",
+    "id": 430,
+    "seed": 472,
+    "coco_id": 210050
+  },
+  {
+    "text": "A bunch of bananas that are in the back of a truck.",
+    "id": 431,
+    "seed": 473,
+    "coco_id": 184633
+  },
+  {
+    "text": "Two women stand under an umbrella at the beach.",
+    "id": 432,
+    "seed": 474,
+    "coco_id": 75023
+  },
+  {
+    "text": "A large elephant swimming in a pond full of water.",
+    "id": 433,
+    "seed": 475,
+    "coco_id": 527728
+  },
+  {
+    "text": "a small copper vase with some flowers in it",
+    "id": 434,
+    "seed": 476,
+    "coco_id": 577735
+  },
+  {
+    "text": "A violet table in the middle of a white themed kitchen",
+    "id": 435,
+    "seed": 477,
+    "coco_id": 561514
+  },
+  {
+    "text": "A four-picture collage of three elephants interacting with each other.",
+    "id": 436,
+    "seed": 478,
+    "coco_id": 125853
+  },
+  {
+    "text": "A picture of three computer screens with two on.",
+    "id": 437,
+    "seed": 479,
+    "coco_id": 72051
+  },
+  {
+    "text": "Pair of dogs sitting on green towel in back seat of motor vehicle.",
+    "id": 438,
+    "seed": 480,
+    "coco_id": 364010
+  },
+  {
+    "text": "A passenger jet aircraft flying in the sky.",
+    "id": 439,
+    "seed": 481,
+    "coco_id": 134042
+  },
+  {
+    "text": "A beautiful dessert waiting to be shared by two people",
+    "id": 440,
+    "seed": 482,
+    "coco_id": 182417
+  },
+  {
+    "text": "Light breaks through a cloudy day at the pier.",
+    "id": 441,
+    "seed": 483,
+    "coco_id": 369533
+  },
+  {
+    "text": "A living room area with some couches and a television",
+    "id": 442,
+    "seed": 484,
+    "coco_id": 405068
+  },
+  {
+    "text": "An adorable kid walks across the rug holding a phone.",
+    "id": 443,
+    "seed": 485,
+    "coco_id": 512116
+  },
+  {
+    "text": "A boy hitting a tennis ball with a racquet.",
+    "id": 444,
+    "seed": 486,
+    "coco_id": 251629
+  },
+  {
+    "text": "A white plate with a slice of cake on top of it.",
+    "id": 445,
+    "seed": 487,
+    "coco_id": 210030
+  },
+  {
+    "text": "A couple of people on a court with tennis rackets.",
+    "id": 446,
+    "seed": 488,
+    "coco_id": 7023
+  },
+  {
+    "text": "A man riding a wind sail over water.",
+    "id": 447,
+    "seed": 489,
+    "coco_id": 151739
+  },
+  {
+    "text": "A man riding a paddle board with two dogs on it.",
+    "id": 448,
+    "seed": 490,
+    "coco_id": 443363
+  },
+  {
+    "text": "A shopping mall filled with lots of different shops.",
+    "id": 449,
+    "seed": 491,
+    "coco_id": 124627
+  },
+  {
+    "text": "A lot of tennis rackets that are on the ground.",
+    "id": 450,
+    "seed": 492,
+    "coco_id": 188318
+  },
+  {
+    "text": "a truck is parked at a campground with snow on it",
+    "id": 451,
+    "seed": 493,
+    "coco_id": 222879
+  },
+  {
+    "text": "A motorcycle is in a parking lot with a helmet on top.",
+    "id": 452,
+    "seed": 494,
+    "coco_id": 361386
+  },
+  {
+    "text": "Two very attractive women enjoy a glass of white wine.",
+    "id": 453,
+    "seed": 495,
+    "coco_id": 1757
+  },
+  {
+    "text": "a bathroom with a wooden water box for the toilet",
+    "id": 454,
+    "seed": 496,
+    "coco_id": 154363
+  },
+  {
+    "text": "A table with a bowl, pitcher vase, and coffee mug.",
+    "id": 455,
+    "seed": 497,
+    "coco_id": 367528
+  },
+  {
+    "text": "Lots of cows eating grass on a large field.",
+    "id": 456,
+    "seed": 498,
+    "coco_id": 122203
+  },
+  {
+    "text": "A man and young child stand in the snow giving thumbs up.",
+    "id": 457,
+    "seed": 499,
+    "coco_id": 78060
+  },
+  {
+    "text": "A wooden horse standing on top of a table.",
+    "id": 458,
+    "seed": 500,
+    "coco_id": 361244
+  },
+  {
+    "text": "A small red plane sitting on top of an airport tarmac.",
+    "id": 459,
+    "seed": 501,
+    "coco_id": 233882
+  },
+  {
+    "text": "A desktop computer monitor sitting on top of a desk.",
+    "id": 460,
+    "seed": 502,
+    "coco_id": 548423
+  },
+  {
+    "text": "a bunch of things are outside of a clean white home",
+    "id": 461,
+    "seed": 503,
+    "coco_id": 578016
+  },
+  {
+    "text": "Two horses on a beach near the water",
+    "id": 462,
+    "seed": 504,
+    "coco_id": 474934
+  },
+  {
+    "text": "People getting ready to board a light plane on an airstrip.",
+    "id": 463,
+    "seed": 505,
+    "coco_id": 54344
+  },
+  {
+    "text": "Four zebras facing the same way drinking from a water hole.",
+    "id": 464,
+    "seed": 506,
+    "coco_id": 107751
+  },
+  {
+    "text": "A busted up toilet sitting inside of a bath tub.",
+    "id": 465,
+    "seed": 507,
+    "coco_id": 342142
+  },
+  {
+    "text": "A rear view of some drinks on a sandy beach.",
+    "id": 466,
+    "seed": 508,
+    "coco_id": 397719
+  },
+  {
+    "text": "A laptop computer sitting on a truck table.",
+    "id": 467,
+    "seed": 509,
+    "coco_id": 206218
+  },
+  {
+    "text": "A church with lots of wooden pews and an illuminated crucifix on the wall.",
+    "id": 468,
+    "seed": 510,
+    "coco_id": 40446
+  },
+  {
+    "text": "Two men close to each other with a video game remote in their hand.",
+    "id": 469,
+    "seed": 511,
+    "coco_id": 526580
+  },
+  {
+    "text": "A shirtless man on a tennis court holding a tennis racket.",
+    "id": 470,
+    "seed": 512,
+    "coco_id": 119640
+  },
+  {
+    "text": "An airplane at the gate in an airport.",
+    "id": 471,
+    "seed": 513,
+    "coco_id": 475710
+  },
+  {
+    "text": "A woman is brushing her teeth with a white and yellow toothbrush.",
+    "id": 472,
+    "seed": 514,
+    "coco_id": 309418
+  },
+  {
+    "text": "A small green train traveling down train tracks.",
+    "id": 473,
+    "seed": 515,
+    "coco_id": 166896
+  },
+  {
+    "text": "A couple of plastic containers filled with food.",
+    "id": 474,
+    "seed": 516,
+    "coco_id": 303922
+  },
+  {
+    "text": "Some colorful umbrellas somewhere in a shaded area during a sunny day.",
+    "id": 475,
+    "seed": 517,
+    "coco_id": 42055
+  },
+  {
+    "text": "a black and white cat wearing a little purple hat",
+    "id": 476,
+    "seed": 518,
+    "coco_id": 286708
+  },
+  {
+    "text": "a snowboarder and a snow skier are posing for a picture",
+    "id": 477,
+    "seed": 519,
+    "coco_id": 21979
+  },
+  {
+    "text": "A white and black truck turning onto a street.",
+    "id": 478,
+    "seed": 520,
+    "coco_id": 474906
+  },
+  {
+    "text": "A dog jumping in the air catching a frisbee.",
+    "id": 479,
+    "seed": 521,
+    "coco_id": 523418
+  },
+  {
+    "text": "A kitchen with a toilet, sink and a bathtub.",
+    "id": 480,
+    "seed": 522,
+    "coco_id": 167898
+  },
+  {
+    "text": "a sign in a cityscape light sup in the rain",
+    "id": 481,
+    "seed": 523,
+    "coco_id": 462211
+  },
+  {
+    "text": "A man is holding an umbrella beside a truck.",
+    "id": 482,
+    "seed": 524,
+    "coco_id": 361124
+  },
+  {
+    "text": "A man driving a horse and cart with another riding a horse behind him.",
+    "id": 483,
+    "seed": 525,
+    "coco_id": 505163
+  },
+  {
+    "text": "Many sausages or hot dogs cooking on a grill.",
+    "id": 484,
+    "seed": 526,
+    "coco_id": 186892
+  },
+  {
+    "text": "A bus riding pass a tower with a crane attached to it.",
+    "id": 485,
+    "seed": 527,
+    "coco_id": 467092
+  },
+  {
+    "text": "A man in an Arabic type outfit on a cell phone.",
+    "id": 486,
+    "seed": 528,
+    "coco_id": 125129
+  },
+  {
+    "text": "Two bathroom sinks under two mirrors next to paper towel dispenser.",
+    "id": 487,
+    "seed": 529,
+    "coco_id": 302159
+  },
+  {
+    "text": "A woman holding up a smart phone and a little girl.",
+    "id": 488,
+    "seed": 530,
+    "coco_id": 447740
+  },
+  {
+    "text": "A street with various buildings on each side and a clock tower.",
+    "id": 489,
+    "seed": 531,
+    "coco_id": 28377
+  },
+  {
+    "text": "A young man holding a bottle of beer while wearing a suit.",
+    "id": 490,
+    "seed": 532,
+    "coco_id": 92416
+  },
+  {
+    "text": "A man in a wet suit riding a wave on a surfboard.",
+    "id": 491,
+    "seed": 533,
+    "coco_id": 83408
+  },
+  {
+    "text": "Two cats laying next to each other on top of a bed.",
+    "id": 492,
+    "seed": 534,
+    "coco_id": 226938
+  },
+  {
+    "text": "A group of people with surfboards walk on the beach.",
+    "id": 493,
+    "seed": 535,
+    "coco_id": 185476
+  },
+  {
+    "text": "A bunch of computer equipment and cables all tangled together.",
+    "id": 494,
+    "seed": 536,
+    "coco_id": 191444
+  },
+  {
+    "text": "a directory next to some snow covered benches",
+    "id": 495,
+    "seed": 537,
+    "coco_id": 374241
+  },
+  {
+    "text": "Baseball players standing at home plate making a play at a ball.",
+    "id": 496,
+    "seed": 538,
+    "coco_id": 162189
+  },
+  {
+    "text": "A small red airplane on the runway at the airport.",
+    "id": 497,
+    "seed": 539,
+    "coco_id": 497096
+  },
+  {
+    "text": "A grey and white dog sitting in the passenger side of a car.",
+    "id": 498,
+    "seed": 540,
+    "coco_id": 131273
+  },
+  {
+    "text": "A table set for a traditional Thanksgiving dinner.",
+    "id": 499,
+    "seed": 541,
+    "coco_id": 276127
+  }
+]

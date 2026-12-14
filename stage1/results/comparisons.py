@@ -6,7 +6,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
 root=Path(__file__).resolve().parent
-src=root.parent/'runs/block1'
+src=root
 records=json.loads((src/'coco.json').read_text())
 with (root/'paired_clip.csv').open() as f:
     pairs=list(csv.DictReader(f))
